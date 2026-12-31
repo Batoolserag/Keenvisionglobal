@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Admin · KeenVision Global</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/flights.css">
+<link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body>
+<header class="site-top">
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center">
+    <span class="brand">KeenVision Global · Admin</span>
+    <button class="btn secondary small" id="logout" type="button" hidden style="color:var(--cream);border-color:var(--cream)">Sign out</button>
+  </div>
+</header>
+
+<!-- SIGN IN -->
+<main id="loginView" class="wrap" style="max-width:420px;padding:3rem 0" hidden>
+  <div class="card">
+    <h1 style="margin-bottom:.4rem">Sign in</h1>
+    <p class="legal" style="margin-bottom:1rem">Administrators only. Sessions expire after 8 hours.</p>
+    <form id="loginForm" novalidate>
+      <div class="field">
+        <label class="lbl" for="pw">Password</label>
+        <input id="pw" type="password" autocomplete="current-password" required>
+      </div>
+      <div class="actions"><button class="btn primary" type="submit" id="loginBtn">Sign in</button></div>
+      <div class="notice error" id="loginError" role="alert" hidden></div>
+    </form>
+  </div>
+</main>
+
+<!-- DASHBOARD -->
+<main id="dashView" class="wrap" style="padding:1.5rem 0 4rem" hidden>
+  <div class="notice error" id="adminNotice" role="alert" hidden></div>
+  <nav class="tabs" role="tablist" aria-label="Admin sections">
+    <button class="tab" role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button class="tab" role="tab" data-tab="bookings" aria-selected="false">Bookings</button>
+    <button class="tab" role="tab" data-tab="enquiries" aria-selected="false">Enquiries</button>
+    <button class="tab" role="tab" data-tab="reviews" aria-selected="false">Reviews</button>
+    <button class="tab" role="tab" data-tab="packages" aria-selected="false">Packages</button>
+  </nav>
+
+  <section data-panel="overview">
+    <div class="stats" id="stats"></div>
+    <div class="grid-2" style="margin-top:1rem">
+      <div class="card"><h2>Popular destinations</h2><ol id="popular" class="plain"></ol></div>
+      <div class="card"><h2>About these numbers</h2><p class="legal" id="valueNote"></p><p class="legal" id="generatedAt"></p></div>
+    </div>
+  </section>
+
+  <section data-panel="bookings" hidden>
+    <div class="toolbar">
+      <div class="field"><label class="lbl" for="bKind">Type</label><select id="bKind"><option value="">All</option><option value="flight">Flights</option><option value="hotel">Hotels</option><option value="package">Packages</option></select></div>
+      <div class="field"><label class="lbl" for="bStatus">Status</label><select id="bStatus"><option value="">All</option><option value="pending">Pending</option><option value="confirmed">Confirmed</option><option value="cancelled">Cancelled</option><option value="completed">Completed</option></select></div>
+      <div class="field"><label class="lbl" for="bDemo">Record type</label><select id="bDemo"><option value="">All</option><option value="true">Demo</option><option value="false">Live</option></select></div>
+      <button class="btn secondary small" type="button" id="bRefresh">Refresh</button>
+    </div>
+    <div class="table-wrap"><table id="bookingsTable"><thead><tr><th>Reference</th><th>Type</th><th>Created</th><th>Customer</th><th>Details</th><th>Total</th><th>Record</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section data-panel="enquiries" hidden>
+    <h2>Visa enquiries</h2>
+    <div class="table-wrap"><table id="visaTable"><thead><tr><th>Reference</th><th>Received</th><th>Journey</th><th>Applicants</th><th>Contact</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+    <h2 style="margin-top:2rem">General enquiries</h2>
+    <div class="table-wrap"><table id="enquiryTable"><thead><tr><th>Received</th><th>Name</th><th>Contact</th><th>Message</th><th>Language</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section data-panel="reviews" hidden>
+    <h2>Reviews</h2>
+    <p class="legal" style="margin-bottom:.8rem">Reviews appear on the website only after you approve them. Test bookings are marked so you can tell them apart.</p>
+    <div class="table-wrap"><table id="reviewTable"><thead><tr><th>Received</th><th>Holiday</th><th>Customer</th><th>Rating</th><th>Review</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section data-panel="packages" hidden>
+    <div class="grid-2" style="grid-template-columns:1fr 1.2fr;align-items:start">
+      <div class="card">
+        <h2 id="pkgFormTitle">Add a package</h2>
+        <form id="pkgForm" novalidate>
+          <div class="grid-2">
+            <div class="field"><label class="lbl" for="pId">ID (slug)</label><input id="pId" placeholder="istanbul-weekend" required></div>
+            <div class="field"><label class="lbl" for="pTitle">Title</label><input id="pTitle" required></div>
+            <div class="field"><label class="lbl" for="pDest">Destination</label><input id="pDest" required></div>
+            <div class="field"><label class="lbl" for="pCountry">Country</label><input id="pCountry" required></div>
+            <div class="field"><label class="lbl" for="pNights">Nights</label><input id="pNights" type="number" min="1" max="60" required></div>
+            <div class="field"><label class="lbl" for="pStars">Hotel stars</label><input id="pStars" type="number" min="1" max="5" required></div>
+            <div class="field"><label class="lbl" for="pFrom">Departure city</label><input id="pFrom" required></div>
+            <div class="field"><label class="lbl" for="pPrice">Price per person</label><input id="pPrice" type="number" min="0" step="1" required></div>
+            <div class="field"><label class="lbl" for="pCur">Currency</label><input id="pCur" value="SAR" maxlength="3" required></div>
+            <div class="field"><label class="lbl" for="pMode">Dates</label><select id="pMode"><option value="flexible">Flexible window</option><option value="fixed">Fixed departure</option></select></div>
+            <div class="field"><label class="lbl" for="pAvFrom">Available from</label><input id="pAvFrom" type="date" required></div>
+            <div class="field"><label class="lbl" for="pAvTo">Available to</label><input id="pAvTo" type="date" required></div>
+            <div class="field"><label class="lbl" for="pStatus">Status</label><select id="pStatus"><option value="available">Available</option><option value="sold_out">Sold out</option><option value="hidden">Hidden</option></select></div>
+            <div class="field"><label class="lbl" for="pCat">Type</label><select id="pCat"><option value="package">Holiday package</option><option value="tour">Tour</option></select></div>
+            <div class="field"><label class="lbl" for="pLabel">Length shown to customers</label><input id="pLabel" placeholder="for example 3 hours or 5 nights"></div>
+            <div class="field"><label class="lbl" for="pIllus">Illustrative offer?</label><select id="pIllus"><option value="false">No, verified</option><option value="true">Yes, illustrative</option></select></div>
+          </div>
+          <div class="field" style="margin-top:.8rem"><label class="lbl" for="pDesc">Description</label><textarea id="pDesc" rows="3" required></textarea></div>
+          <div class="grid-2" style="margin-top:.8rem">
+            <div class="field"><label class="lbl" for="pInc">Included (one per line)</label><textarea id="pInc" rows="4"></textarea></div>
+            <div class="field"><label class="lbl" for="pExc">Not included (one per line)</label><textarea id="pExc" rows="4"></textarea></div>
+          </div>
+          <div class="actions">
+            <button class="btn primary" type="submit">Save package</button>
+            <button class="btn secondary" type="button" id="pReset">Clear</button>
+          </div>
+          <div class="notice error" id="pkgError" role="alert" hidden></div>
+          <div class="notice info" id="pkgOk" hidden></div>
+        </form>
+      </div>
+      <div class="table-wrap"><table id="pkgTable"><thead><tr><th>Title</th><th>Destination</th><th>Price</th><th>Status</th><th></th></tr></thead><tbody></tbody></table></div>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>

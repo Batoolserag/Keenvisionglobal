@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KeenVision Global · Holidays, tours, flights and stays from Saudi Arabia</title>
+<meta name="description" content="Holidays, tours, flights, stays and visas from Saudi Arabia. Prices in riyals, and advisers you can message on WhatsApp.">
+<link rel="alternate" hreflang="en" href="https://keenvisionglobal.com/">
+<link rel="alternate" hreflang="ar" href="https://keenvisionglobal.com/ar/">
+<meta name="theme-color" content="#173c39">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site-redesign.css">
+<style>
+:root{
+  --green:#173c39;--green-2:#215450;--green-deep:#10302d;--green-soft:#e6eee8;
+  --plum:#5b3f74;--plum-2:#47305c;--plum-soft:#dccff0;
+  --cream:#f5f2ea;--sand:#efe6cf;--card:#fbfaf6;--field:#fffdf8;
+  --ink:#1c2b28;--muted:#66736f;--line:#dcd6c7;
+  --serif:"DM Serif Display",Georgia,serif;
+  --sans:"DM Sans","IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html[lang="ar"]{--serif:"IBM Plex Sans Arabic",system-ui,sans-serif;--sans:"IBM Plex Sans Arabic",system-ui,sans-serif}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] .brand b,html[lang="ar"] .brand .g{font-weight:700}
+html[lang="ar"] .hero h1 em{font-style:normal}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1rem/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.1}
+h1{font-size:clamp(2.6rem,5vw,4.2rem)}
+h2{font-size:clamp(1.8rem,3vw,2.5rem)}
+h3{font-size:1.25rem}
+p{margin:0}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+[hidden]{display:none!important}
+
+/* header */
+.top{background:var(--green);color:var(--cream);position:sticky;top:0;z-index:50}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
+.brand{display:inline-flex;align-items:baseline;gap:.3em;text-decoration:none;color:var(--cream);white-space:nowrap}
+.brand b,.brand .g{font:400 1.45rem var(--serif);color:var(--cream)}
+.brand .g{color:var(--sand)}
+.nav{display:flex;gap:1.3rem;font-size:.95rem}
+.nav a{color:var(--cream);opacity:.85;text-decoration:none}
+.nav a:hover{opacity:1;text-decoration:underline}
+.tools{display:flex;align-items:center;gap:.6rem}
+.cur-wrap{position:relative}
+.cur-btn{display:inline-flex;align-items:center;gap:.45rem;background:#fbfaf6;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:.4rem .65rem;font:600 .88rem var(--sans);cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.cur-btn:hover{border-color:var(--plum);box-shadow:0 0 0 3px rgba(91,63,116,.18)}
+.cur-btn img{border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.cur-list{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:120;list-style:none;margin:0;padding:.25rem;min-width:200px;max-height:260px;overflow-y:auto;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 20px 40px -18px rgba(0,0,0,.35)}
+.cur-list button{width:100%;display:grid;grid-template-columns:auto 1fr;gap:0 .55rem;align-items:center;border:0;background:transparent;border-radius:9px;padding:.38rem .5rem;cursor:pointer;text-align:start;color:var(--ink)}
+.cur-list button:hover,.cur-list button[aria-selected="true"]{background:var(--green-soft)}
+.cur-list img{grid-row:span 2;width:18px;height:13px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.cur-list b{font-size:.9rem;line-height:1.2}
+.cur-list small{font-size:.75rem;color:var(--muted);line-height:1.2}
+.lang{color:var(--cream);font-weight:600;font-size:.92rem;text-decoration:none;border:1px solid rgba(245,242,234,.35);border-radius:10px;padding:.4rem .7rem}
+.plan{background:var(--plum);color:#fff;border:0;border-radius:999px;padding:.6rem 1.1rem;font-weight:700;cursor:pointer}
+.plan:hover{background:var(--plum-2)}
+@media (max-width:980px){.nav{display:none}}
+@media (max-width:560px){.lang{display:none}}
+
+/* hero */
+.hero{background:var(--green);color:var(--cream);padding:3.2rem 0 6rem}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start}
+.kicker{font:600 .78rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:rgba(245,242,234,.72)}
+.hero h1{margin:1rem 0 .9rem}
+.hero h1 em{display:block;color:var(--plum-soft);font-style:italic}
+.sub{color:rgba(245,242,234,.85);font-size:1.1rem;max-width:44ch}
+
+/* search */
+.search{position:relative;margin-top:1.8rem;background:var(--card);color:var(--ink);border-radius:24px;padding:1.1rem;box-shadow:0 30px 60px -40px rgba(0,0,0,.6)}
+.tabs{display:flex;gap:.3rem;flex-wrap:wrap;margin-bottom:.9rem}
+.tab{display:inline-flex;align-items:center;gap:.45rem;border:0;background:transparent;border-radius:999px;padding:.55rem .95rem;font-weight:600;color:var(--muted);cursor:pointer}
+.tab:hover{background:var(--green-soft);color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--plum);color:#fff}
+.trip{display:inline-flex;background:var(--green-soft);border-radius:999px;padding:.2rem;margin-bottom:.8rem}
+.trip label{cursor:pointer;padding:.38rem .9rem;border-radius:999px;font-weight:600;font-size:.88rem;color:var(--muted)}
+.trip input{position:absolute;opacity:0;pointer-events:none}
+.trip label:has(input:checked){background:#fff;color:var(--ink)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin-bottom:.6rem}
+.row.four{grid-template-columns:repeat(3,minmax(0,1fr))}
+.fld{position:relative;display:grid;gap:.15rem;background:var(--field);border:1px solid var(--line);border-radius:14px;padding:.6rem .8rem;min-width:0;cursor:text}
+.fld:focus-within,.fld.open{border-color:var(--plum);box-shadow:0 0 0 3px rgba(91,63,116,.12)}
+.fld[hidden]{display:none}
+.lbl{font:600 .66rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.fld input,.pick{border:0;background:transparent;font:600 1rem var(--sans);color:var(--ink);padding:.15rem 0;outline:none;width:100%;min-width:0;text-align:start;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fld input{cursor:text}
+.fld input::placeholder{color:#9aa39e;font-weight:500}
+.go{width:100%;margin-top:.5rem;background:var(--plum);color:#fff;border:0;border-radius:16px;padding:1rem;font:700 1.02rem var(--sans);cursor:pointer}
+.go:hover{background:var(--plum-2)}
+.formmsg{color:#8e3b28;font-size:.9rem;margin-top:.5rem}
+.sug{position:absolute;inset-inline:0;top:calc(100% + 6px);z-index:60;list-style:none;margin:0;padding:.3rem;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.35);max-height:300px;overflow-y:auto}
+.sug button{width:100%;display:grid;gap:.1rem;border:0;background:transparent;border-radius:10px;padding:.5rem .6rem;text-align:start;cursor:pointer}
+.sug button:hover,.sug button.act{background:var(--green-soft)}
+.sug small{color:var(--muted);font-size:.8rem}
+.pop{position:fixed;z-index:100;width:336px;max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);overflow-y:auto;background:#fff;border:1px solid var(--line);border-radius:20px;padding:1rem;box-shadow:0 30px 60px -26px rgba(0,0,0,.4)}
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.6rem}
+.cal-head b{font:600 1rem var(--sans)}
+.iconbtn{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1.1rem;line-height:1}
+.iconbtn:hover{border-color:var(--plum);color:var(--plum)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
+.cal .wd{font:600 .7rem var(--sans);color:var(--muted);padding:.2rem 0 .4rem}
+.day{height:36px;border:0;background:transparent;border-radius:11px;cursor:pointer;font-size:.92rem}
+.day:hover:not(:disabled){background:var(--green-soft)}
+.day.range{background:var(--green-soft);border-radius:0}
+.day.sel{background:var(--plum);color:#fff;font-weight:600}
+.day.today{box-shadow:inset 0 0 0 1px var(--plum)}
+.day:disabled{opacity:.28;cursor:not-allowed}
+.pop-foot{margin-top:.7rem;font-size:.84rem;color:var(--muted);text-align:center}
+.grow{display:flex;justify-content:space-between;align-items:center;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.grow:last-of-type{border-bottom:0}
+.grow b{display:block;font-weight:600}
+.grow small{color:var(--muted);font-size:.85rem}
+.ctr{display:flex;align-items:center;gap:.8rem}
+.ctr button{width:34px;height:34px;border-radius:50%;border:1px solid var(--green);background:#fff;color:var(--green);font-size:1.1rem;cursor:pointer;line-height:1}
+.ctr button:disabled{opacity:.3;cursor:not-allowed;border-color:var(--line);color:var(--muted)}
+.ctr span{min-width:18px;text-align:center;font-weight:600}
+.done{margin-top:.6rem;width:100%;background:var(--plum);color:#fff;border:0;border-radius:14px;padding:.7rem;font-weight:600;cursor:pointer}
+@media (max-width:640px){.row,.row.four{grid-template-columns:1fr}}
+
+/* sections */
+.section{padding:4.5rem 0}
+.section.alt{background:#ebe5d5}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.head p{color:var(--muted);max-width:44ch}
+.eyebrow{display:block;color:var(--green-2);font:600 .76rem var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-bottom:.6rem}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 26px 44px -30px rgba(16,48,45,.5)}
+.photo{position:relative;height:200px;background:#dfe7de;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;color:#5b6d66;font:500 .76rem var(--sans);letter-spacing:.05em;text-transform:uppercase;overflow:hidden}
+.photo.t2{background:#ebe3cc}.photo.t3{background:#d3dfd6}.photo.t4{background:#e9dacb}
+.photo svg.i{width:28px;height:28px;opacity:.55}
+.photo .ph-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo span{position:relative;background:rgba(255,255,255,.9);padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em}
+.cbody{padding:1rem 1.2rem 1.2rem;display:grid;gap:.4rem;flex:1}
+.cbody h3{margin:0}
+.cmeta{color:var(--muted);font-size:.9rem}
+.cfoot{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem}
+.price{font-weight:700;color:var(--green)}
+.price small{display:block;font-weight:400;color:var(--muted);font-size:.75rem}
+.btn{display:inline-block;background:var(--plum);color:#fff;border-radius:12px;padding:.6rem .9rem;font-weight:600;font-size:.9rem;text-decoration:none;white-space:nowrap}
+.btn:hover{background:var(--plum-2)}
+.mail{color:var(--muted);font-size:.85rem;text-decoration:underline}
+.foot-note{margin-top:1.2rem;color:var(--muted);font-size:.85rem}
+@media (max-width:980px){.cards{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.cards{grid-template-columns:1fr}}
+
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.4rem}
+.svc .ic{width:46px;height:46px;border-radius:50%;background:var(--green);color:var(--sand);display:grid;place-items:center;margin-bottom:.9rem}
+.svc p{color:var(--muted);font-size:.95rem;margin-top:.4rem}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem}
+.steps div{border-top:1px solid var(--green);padding-top:.9rem}
+.steps b{font:400 2rem var(--serif);color:var(--green-2)}
+.steps p{color:var(--muted);font-size:.95rem;margin-top:.3rem}
+@media (max-width:980px){.svc-grid,.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.svc-grid,.steps{grid-template-columns:1fr}}
+
+.contact-box{background:var(--green);color:var(--cream);border-radius:26px;padding:2.6rem;display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center}
+.contact-box p{color:rgba(245,242,234,.8);margin-top:.5rem}
+.contact-box .btn{background:var(--plum-soft);color:var(--green-deep);padding:.9rem 1.4rem;font-size:1rem}
+.contact-box .btn:hover{background:#c9b7e6}
+@media (max-width:820px){.contact-box{grid-template-columns:1fr;padding:2rem}}
+
+/* footer */
+footer{background:var(--green-deep);color:rgba(245,242,234,.8);padding:3.4rem 0 calc(2rem + env(safe-area-inset-bottom,0px));font-size:.93rem}
+.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2.2rem}
+footer h4{margin:0 0 .8rem;color:var(--cream);font:600 .95rem var(--sans)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+footer a{color:rgba(245,242,234,.82);text-decoration:none;font-family:var(--sans)}
+footer a:hover{color:var(--sand);text-decoration:underline}
+footer .brand b{color:var(--cream)}
+.fbot{margin-top:2.6rem;padding-top:1.2rem;border-top:1px solid rgba(245,242,234,.14);font-size:.85rem}
+@media (max-width:820px){.fcols{grid-template-columns:1fr 1fr}.fcols > div:first-child{grid-column:1/-1}}
+@media (max-width:480px){.fcols{grid-template-columns:1fr}}
+
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:200;display:inline-flex;align-items:center;gap:.5rem;background:#1f8f4e;color:#fff;text-decoration:none;border-radius:999px;padding:.75rem 1.1rem;font:600 .95rem var(--sans);box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+.wa-float:hover{background:#17703c}
+@media (max-width:560px){.wa-float span{display:none}.wa-float{padding:.8rem}}
+
+/* v9: menu, full-width search rows, phone layout, no scrollbar on currency */
+.menu-btn{display:none;width:44px;height:44px;border:1px solid rgba(245,242,234,.35);border-radius:10px;background:transparent;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0}
+.menu-btn span{display:block;width:18px;height:2px;background:var(--cream);border-radius:2px}
+.cur-list{max-height:none;overflow:visible}
+.row[data-n="1"]{grid-template-columns:1fr}
+.row[data-n="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.row[data-n="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.help-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.help-card{padding:1.3rem;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:.5rem}
+.help-card .ic{width:44px;height:44px;border-radius:50%;background:var(--green);color:var(--sand);display:grid;place-items:center;margin-bottom:.4rem}
+.help-card h3{margin:0}
+.help-card p{color:var(--muted);font-size:.93rem;margin:0}
+.help-card .ic svg{width:20px;height:20px}
+@media (max-width:980px){
+  .menu-btn{display:flex}
+  .nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--green);padding:.4rem 1.25rem 1rem;border-top:1px solid rgba(245,242,234,.14);box-shadow:0 18px 30px -18px rgba(0,0,0,.5)}
+  .nav.open{display:flex}
+  .nav a{padding:.85rem 0;border-bottom:1px solid rgba(245,242,234,.12);font-size:1rem;opacity:1}
+  .help-grid{grid-template-columns:1fr 1fr}
+  .plan{display:none}
+  .top{position:sticky}
+}
+@media (max-width:640px){
+  body{font-size:.98rem}
+  .wrap{width:calc(100% - 2rem)}
+  .bar{height:64px}
+  .brand b,.brand .g{font-size:1.25rem}
+  .cur-btn{padding:.35rem .5rem;font-size:.82rem}
+  .cur-btn span{display:none}
+  .lang{display:none}
+  .hero{padding:1.6rem 0 2.6rem}
+  .hero h1{font-size:2.2rem;margin:.6rem 0 .6rem}
+  .sub{font-size:1rem}
+  .search{padding:.8rem;border-radius:20px;margin-top:1.2rem}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -.2rem .8rem;padding:0 .2rem .2rem;-webkit-overflow-scrolling:touch}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;padding:.5rem .8rem;font-size:.88rem}
+  .trip{display:flex;width:100%}
+  .trip label{flex:1;text-align:center;padding:.5rem .6rem}
+  .row,.row.four,.row[data-n]{grid-template-columns:1fr !important;gap:.5rem}
+  .fld{padding:.7rem .85rem;min-height:58px}
+  .fld input,.pick{font-size:1rem}
+  .go{padding:1.05rem;font-size:1.05rem;margin-top:.6rem}
+  .section{padding:3rem 0}
+  .head{margin-bottom:1.2rem}
+  .head p{max-width:none}
+  .head > div:last-child{align-items:flex-start !important}
+  .cards,.help-grid,.svc-grid,.steps{grid-template-columns:1fr !important}
+  .card .photo{height:180px}
+  .svc,.help-card{padding:1.1rem}
+  .contact-box{padding:1.4rem}
+  .contact-box .btn{width:100%;text-align:center}
+  .btn{padding:.75rem 1rem}
+  .fcols{grid-template-columns:1fr !important;gap:1.6rem}
+  .wa-float span{display:none}
+  .pop{width:calc(100vw - 24px);left:12px !important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5 0 1 .4 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.6 1.3.4l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+  <symbol id="bed" viewBox="0 0 24 24"><path d="M3 20v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 16h18M7 10V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"/></symbol>
+  <symbol id="box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4V7zM3 7l9 4 9-4M12 11v10"/></symbol>
+  <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+  <symbol id="card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M14 10h4M14 13h3"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9 10.5h6M9 13.5h6M12 7.5v9"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/"><b>KeenVision</b><span class="g">Global</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#dest" data-i="nDest">Destinations</a>
+      <a href="#holidays" data-i="nHolidays">Holidays</a>
+      <a href="#tours" data-i="nTours">Tours</a>
+      <a href="/visas/" data-i="nVisas">Visas</a>
+      <a href="/help/" data-i="nHelp">Help</a>
+      <a href="/account/" data-i="nAccount">Account</a>
+    </nav>
+    <div class="tools">
+      <div class="cur-wrap">
+        <button type="button" class="cur-btn" id="curBtn" aria-haspopup="listbox" aria-expanded="false"><span id="curCode">SAR</span></button>
+        <ul class="cur-list" id="curList" role="listbox" hidden></ul>
+      </div>
+      <a class="lang" id="langLink" href="/ar/">العربية</a>
+      <button class="plan" id="planBtn" type="button" data-i="planTrip">Plan a trip</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="kicker" data-i="kicker">Travel from Saudi Arabia</p>
+      <h1><span data-i="h1a">Plan the whole trip</span> <em data-i="h1b">in one place.</em></h1>
+      <p class="sub" data-i="sub">Holidays, tours, flights, stays and visas. Prices in riyals, and advisers you can message on WhatsApp.</p>
+    </div>
+    <form class="search" id="search" novalidate aria-label="Search" onsubmit="return false">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab" role="tab" data-tab="stays" aria-selected="true"><svg class="i"><use href="#bed"/></svg><span data-i="tStays">Stays</span></button>
+          <button type="button" class="tab" role="tab" data-tab="flights" aria-selected="false"><svg class="i"><use href="#plane"/></svg><span data-i="tFlights">Flights</span></button>
+          <button type="button" class="tab" role="tab" data-tab="packages" aria-selected="false"><svg class="i"><use href="#box"/></svg><span data-i="tPackages">Holidays</span></button>
+          <button type="button" class="tab" role="tab" data-tab="tours" aria-selected="false"><svg class="i"><use href="#compass"/></svg><span data-i="tTours">Tours</span></button>
+          <button type="button" class="tab" role="tab" data-tab="visas" aria-selected="false"><svg class="i"><use href="#card"/></svg><span data-i="tVisas">Visas</span></button>
+        </div>
+
+        <div class="trip" id="tripSeg" role="radiogroup" aria-label="Trip type">
+          <label><input type="radio" name="trip" value="oneway"><span data-i="oneWay">One way</span></label>
+          <label><input type="radio" name="trip" value="return" checked><span data-i="roundTrip">Return</span></label>
+        </div>
+
+        <div class="row" id="rowPlaces">
+          <div class="fld" id="fFrom">
+            <label class="lbl" for="from" data-i="from">From</label>
+            <input id="from" autocomplete="off" placeholder="">
+            <ul class="sug" id="sugFrom" role="listbox" hidden></ul>
+          </div>
+          <div class="fld" id="fTo">
+            <label class="lbl" for="to" id="lTo" data-i="destination">Destination</label>
+            <input id="to" autocomplete="off" placeholder="">
+            <ul class="sug" id="sugTo" role="listbox" hidden></ul>
+          </div>
+        </div>
+
+        <div class="row four" id="rowDates">
+          <div class="fld" id="fDep">
+            <span class="lbl" id="lDep" data-i="depart">Depart</span>
+            <button type="button" class="pick" id="btnDep"></button>
+          </div>
+          <div class="fld" id="fRet">
+            <span class="lbl" id="lRet" data-i="ret">Return</span>
+            <button type="button" class="pick" id="btnRet"></button>
+          </div>
+          <div class="fld" id="fGuests">
+            <span class="lbl" data-i="travellers">Travellers</span>
+            <button type="button" class="pick" id="btnGuests"></button>
+          </div>
+        </div>
+
+        <button class="go" id="goBtn" type="submit" data-i="search">Search</button>
+        <p class="formmsg" id="formMsg" role="alert" hidden></p>
+        <div class="pop" id="pop" hidden></div>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="dest">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow" data-i="destEyebrow">Destinations</span><h2 data-i="destTitle">Where travellers are going</h2></div>
+      <p data-i="destNote">Starting prices per person. Choose a destination to see holidays there.</p>
+    </div>
+    <div class="cards" id="destGrid"></div>
+  </div>
+</section>
+
+<section class="section" id="holidays">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow" data-i="holEyebrow">Holidays</span><h2 data-i="holTitle">Holidays for every budget</h2></div>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:.6rem"><p data-i="holNote">Hotel and flight packages, with the length, hotel and price shown up front.</p><a class="btn" href="/packages/" data-i="holAll">See all holidays</a></div>
+    </div>
+    <div class="cards" id="holidayGrid"></div>
+    <p class="foot-note" id="holidayNote" hidden></p>
+  </div>
+</section>
+<section class="section alt" id="tours">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow" data-i="toursEyebrow">Tours</span><h2 data-i="toursTitle">Tours we arrange</h2></div>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:.6rem"><p data-i="toursNote">Private and small-group days out. Message us about any tour and we will arrange it.</p><a class="btn" href="/packages/?category=tour" data-i="toursAll">See all tours</a></div>
+    </div>
+    <div class="cards" id="tourGrid"></div>
+    <p class="foot-note" data-i="toursFoot">Prices are per person and illustrative until confirmed by an adviser.</p>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow" data-i="svcEyebrow">What we arrange</span><h2 data-i="svcTitle">Everything for the trip</h2></div></div>
+    <div class="svc-grid">
+      <article class="svc"><div class="ic"><svg class="i"><use href="#plane"/></svg></div><h3 data-i="s1t">Flights</h3><p data-i="s1d">Return and one-way flights, compared across airlines and booking sites.</p></article>
+      <article class="svc"><div class="ic"><svg class="i"><use href="#bed"/></svg></div><h3 data-i="s2t">Stays</h3><p data-i="s2d">Hotels, apartments and villas, compared across booking sites.</p></article>
+      <article class="svc"><div class="ic"><svg class="i"><use href="#box"/></svg></div><h3 data-i="s3t">Holidays</h3><p data-i="s3d">Flight and hotel packages, arranged by an adviser when you want it simpler.</p></article>
+      <article class="svc"><div class="ic"><svg class="i"><use href="#compass"/></svg></div><h3 data-i="s4t">Tours</h3><p data-i="s4d">Guided days out and small-group trips with transport where it is included.</p></article>
+      <article class="svc"><div class="ic"><svg class="i"><use href="#card"/></svg></div><h3 data-i="s5t">Visas</h3><p data-i="s5d">Requirements, fees and appointments explained for your nationality.</p></article>
+      <article class="svc"><div class="ic"><svg class="i"><use href="#shield"/></svg></div><h3 data-i="s6t">Support</h3><p data-i="s6d">Advisers you can message on WhatsApp, before, during and after your trip.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="help">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow" data-i="helpEyebrow">Visas and help</span><h2 data-i="helpTitle">Everything else you may need</h2></div></div>
+    <div class="cards help-grid">
+      <a class="card help-card" href="/visas/"><div class="ic"><svg class="i"><use href="#card"/></svg></div><h3 data-i="hcVisaT">Visa enquiry</h3><p data-i="hcVisaD">Requirements and fees explained for your nationality.</p></a>
+      <a class="card help-card" href="/bookings/"><div class="ic"><svg class="i"><use href="#icon-search"/></svg></div><h3 data-i="hcBookT">Find my booking</h3><p data-i="hcBookD">Check a booking with your reference and email.</p></a>
+      <a class="card help-card" href="/help/"><div class="ic"><svg class="i"><use href="#chat"/></svg></div><h3 data-i="hcHelpT">Help and questions</h3><p data-i="hcHelpD">Answers about searching, booking, prices and cancellations.</p></a>
+      <a class="card help-card" href="/terms/"><div class="ic"><svg class="i"><use href="#shield"/></svg></div><h3 data-i="hcTermsT">Terms and refunds</h3><p data-i="hcTermsD">How bookings, cancellations and refunds work.</p></a>
+    </div>
+  </div>
+</section>
+<section class="section alt" id="how">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow" data-i="howEyebrow">How it works</span><h2 data-i="howTitle">Four simple steps</h2></div></div>
+    <div class="steps">
+      <div><b>1</b><h3 data-i="h1t">Search</h3><p data-i="h1d">Choose a route, dates and travellers.</p></div>
+      <div><b>2</b><h3 data-i="h2t">Compare</h3><p data-i="h2d">See live prices on the booking sites, side by side.</p></div>
+      <div><b>3</b><h3 data-i="h3t">Book</h3><p data-i="h3d">Choose your option and confirm the details on the booking site.</p></div>
+      <div><b>4</b><h3 data-i="h4t">Travel with support</h3><p data-i="h4d">Message us on WhatsApp for changes or questions.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="contact-box">
+      <div>
+        <h2 data-i="cTitle">Questions? Message an adviser.</h2>
+        <p data-i="cSub">An adviser replies within one working day.</p>
+        <p><a href="mailto:info@keenvisionglobal.com" style="color:var(--plum-soft)">info@keenvisionglobal.com</a></p>
+      </div>
+      <a class="btn" href="https://wa.me/966555550142" data-i="waLink">WhatsApp an adviser</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <div class="brand"><b>KeenVision</b><span class="g">Global</span></div>
+        <p style="margin-top:1rem;max-width:40ch" data-i="fDesc">Holidays, tours, flights, stays and visas for travellers from Saudi Arabia.</p>
+      </div>
+      <div>
+        <h4 data-i="fExplore">Explore</h4>
+        <ul>
+          <li><a href="/packages/" data-i="fHolidays">Holidays</a></li>
+          <li><a href="/packages/?category=tour" data-i="fTours">Tours</a></li>
+          <li><a href="/visas/" data-i="fVisas">Visas</a></li>
+          <li><a href="/help/" data-i="fHelp">Help</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i="fContact">Contact</h4>
+        <ul>
+          <li><a href="mailto:info@keenvisionglobal.com">info@keenvisionglobal.com</a></li>
+          <li><a href="https://wa.me/966555550142" data-i="waLink">WhatsApp an adviser</a></li>
+          <li><a href="/bookings/" data-i="fBooking">Find my booking</a></li>
+          <li><a href="/terms/" data-i="fTerms">Terms and refunds</a></li>
+          <li><a href="/privacy/" data-i="fPrivacy">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot"><span data-i="fCopy">© 2026 KeenVision Global</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/966555550142" aria-label="Chat on WhatsApp"><svg class="i" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" stroke="none" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg><span data-i="waFloat">WhatsApp</span></a>
+
+<script>
+/* ---------- language ---------- */
+const IS_AR = document.documentElement.lang === 'ar';
+const LOCALE = IS_AR ? 'ar-SA' : 'en-GB';
+const WA = '966555550142';
+const EMAIL = 'info@keenvisionglobal.com';
+
+const T = {
+  en: {
+    nDest:'Destinations', nTours:'Tours', nServices:'Services', nContact:'Contact', planTrip:'Plan a trip',
+    kicker:'Travel from Saudi Arabia', h1a:'Plan the whole trip', h1b:'in one place.',
+    sub:'Holidays, tours, flights, stays and visas. Prices in riyals, and advisers you can message on WhatsApp.',
+    tStays:'Stays', tFlights:'Flights', tPackages:'Holidays', tTours:'Tours', tVisas:'Visas',
+    oneWay:'One way', roundTrip:'Return', from:'From', destination:'Destination', to:'To', depart:'Depart', ret:'Return',
+    checkin:'Check-in', checkout:'Check-out', travelDate:'Travel date', date:'Date', country:'Destination country',
+    travellers:'Travellers', search:'Search', askTour:'Ask on WhatsApp', enquire:'Enquire', emailUs:'or email us',
+    destEyebrow:'Destinations', destTitle:'Where travellers are going', destNote:'Starting prices per person. Choose a destination to see holidays there.',
+    toursEyebrow:'Tours', toursTitle:'Tours we arrange', toursNote:'Private and small-group days out. Message us about any tour and we will arrange it.',
+    toursFoot:'Prices are per person and illustrative until confirmed by an adviser.',
+    svcEyebrow:'What we arrange', svcTitle:'Everything for the trip',
+    s1t:'Flights', s1d:'Return and one-way flights, compared across airlines and booking sites.',
+    s2t:'Stays', s2d:'Hotels, apartments and villas, compared across booking sites.',
+    s3t:'Holidays', s3d:'Flight and hotel packages, arranged by an adviser when you want it simpler.',
+    s4t:'Tours', s4d:'Guided days out and small-group trips with transport where it is included.',
+    s5t:'Visas', s5d:'Requirements, fees and appointments explained for your nationality.',
+    s6t:'Support', s6d:'Advisers you can message on WhatsApp, before, during and after your trip.',
+    howEyebrow:'How it works', howTitle:'Four simple steps', viewTour:'View tour',
+    h1t:'Search', h1d:'Choose a route, dates and travellers.', h2t:'Compare', h2d:'See live prices on the booking sites, side by side.',
+    h3t:'Book', h3d:'Choose your option and confirm the details on the booking site.', h4t:'Travel with support', h4d:'Message us on WhatsApp for changes or questions.',
+    cTitle:'Questions? Message an adviser.', cSub:'An adviser replies within one working day.', waLink:'WhatsApp an adviser', waFloat:'WhatsApp',
+    fDesc:'Holidays, tours, flights, stays and visas for travellers from Saudi Arabia.', fExplore:'Explore', fContact:'Contact',
+    fHolidays:'Holidays', fTours:'Tours', fVisas:'Visas', fHelp:'Help', fBooking:'Find my booking', fTerms:'Terms and refunds', fPrivacy:'Privacy',
+    fCopy:'© 2026 KeenVision Global',
+    adults:'Adults', adultsSub:'Age 12 and over', children:'Children', childrenSub:'Age 2 to 11', done:'Done',
+    pickFrom:'Choose a departure city or airport from the list.', pickTo:'Choose a destination from the list.',
+    pickDate:'Choose a date.', pickReturn:'Choose a return date after the start date.', pickDest:'Choose a destination.',
+    pickDestTours:'Tell us a destination, or send us your question on WhatsApp.', unavailable:'Airports could not be loaded. Refresh the page.',
+    noMatch:'No matches', addDate:'Add date', pickStart:'Choose the start date', pickEnd:'Choose the end date',
+    guestsTxt:(a,c)=>`${a} adult${a>1?'s':''}${c?`, ${c} child${c>1?'ren':''}`:''}`,
+    from2:'From', perPerson:'per person', holidaysFor:'Holidays to',
+  },
+  ar: {
+    nDest:'الوجهات', nTours:'الجولات', nServices:'الخدمات', nContact:'تواصل معنا', planTrip:'خطط لرحلتك',
+    kicker:'السفر من المملكة العربية السعودية', h1a:'خطط لرحلتك كاملة', h1b:'في مكان واحد.',
+    sub:'عطلات وجولات وطيران وإقامة وتأشيرات. الأسعار بالريال، ومستشارون تراسلهم على واتساب.',
+    tStays:'إقامة', tFlights:'طيران', tPackages:'عطلات', tTours:'جولات', tVisas:'تأشيرات',
+    oneWay:'ذهاب فقط', roundTrip:'ذهاب وعودة', from:'من', destination:'الوجهة', to:'إلى', depart:'المغادرة', ret:'العودة',
+    checkin:'تسجيل الوصول', checkout:'تسجيل المغادرة', travelDate:'تاريخ السفر', date:'التاريخ', country:'دولة الوجهة',
+    travellers:'المسافرون', search:'بحث', askTour:'اسأل عبر واتساب', enquire:'استفسر', emailUs:'أو أرسل بريداً',
+    destEyebrow:'الوجهات', destTitle:'وجهات يقصدها المسافرون', destNote:'أسعار تبدأ من، للشخص، بالريال. اختر وجهة لرؤية العطلات فيها.',
+    toursEyebrow:'الجولات', toursTitle:'جولات نرتبها لك', toursNote:'جولات خاصة ولمجموعات صغيرة. راسلنا بشأن أي جولة ونرتبها لك.',
+    toursFoot:'الأسعار للشخص وتوضيحية حتى يؤكدها مستشار.',
+    svcEyebrow:'ما نرتبه لك', svcTitle:'كل ما تحتاجه للرحلة',
+    s1t:'الطيران', s1d:'رحلات ذهاب وعودة أو ذهاب فقط، نقارنها بين شركات الطيران ومواقع الحجز.',
+    s2t:'الإقامة', s2d:'فنادق وشقق وفلل، نقارنها بين مواقع الحجز.',
+    s3t:'العطلات', s3d:'باقات طيران وفندق، يرتبها مستشار عندما تريد الأمر أبسط.',
+    s4t:'الجولات', s4d:'جولات يوم كامل ورحلات لمجموعات صغيرة، مع النقل حيث يكون متضمناً.',
+    s5t:'التأشيرات', s5d:'شرح المتطلبات والرسوم والمواعيد حسب جنسيتك.',
+    s6t:'الدعم', s6d:'مستشارون تراسلهم على واتساب قبل الرحلة وأثناءها وبعدها.',
+    howEyebrow:'كيف نعمل', howTitle:'أربع خطوات بسيطة', viewTour:'عرض الجولة',
+    h1t:'ابحث', h1d:'اختر المسار أو الوجهة، والتواريخ، وعدد المسافرين.', h2t:'قارن', h2d:'شاهد الأسعار الحية على مواقع الحجز جنباً إلى جنب.',
+    h3t:'احجز', h3d:'اختر ما يناسبك وأكد التفاصيل على موقع الحجز.', h4t:'سافر بدعم', h4d:'راسلنا على واتساب للتعديلات والأسئلة.',
+    cTitle:'لديك سؤال؟ راسل مستشاراً.', cSub:'يرد المستشار خلال يوم عمل واحد.', waLink:'راسل مستشاراً على واتساب', waFloat:'واتساب',
+    fDesc:'عطلات وجولات وطيران وإقامة وتأشيرات للمسافرين من المملكة العربية السعودية.', fExplore:'استكشف', fContact:'تواصل',
+    fHolidays:'العطلات', fTours:'الجولات', fVisas:'التأشيرات', fHelp:'المساعدة', fBooking:'ابحث عن حجزي', fTerms:'الشروط والاسترداد', fPrivacy:'الخصوصية',
+    fCopy:'© ٢٠٢٦ كين فيجن جلوبال',
+    adults:'البالغون', adultsSub:'١٢ سنة فأكثر', children:'الأطفال', childrenSub:'من ٢ إلى ١١ سنة', done:'تم',
+    pickFrom:'اختر مدينة أو مطار المغادرة من القائمة.', pickTo:'اختر الوجهة من القائمة.',
+    pickDate:'اختر التاريخ.', pickReturn:'اختر تاريخاً بعد تاريخ البداية.', pickDest:'اختر الوجهة.',
+    pickDestTours:'أخبرنا بالوجهة، أو أرسل سؤالك على واتساب.', unavailable:'تعذر تحميل المطارات. أعد تحميل الصفحة.',
+    noMatch:'لا توجد نتائج', addDate:'أضف تاريخاً', pickStart:'اختر تاريخ البداية', pickEnd:'اختر تاريخ النهاية',
+    guestsTxt:(a,c)=>`${a} بالغ${c?`، ${c} طفل`:''}`,
+    from2:'ابتداءً من', perPerson:'للشخص', holidaysFor:'عطلات إلى',
+  },
+};
+const TX = T[IS_AR ? 'ar' : 'en'];
+
+/* ---------- data ---------- */
+const DESTINATIONS = [
+  { name:'Istanbul', ar:'إسطنبول', country:'Turkey', countryAr:'تركيا', sar:2350, tone:'' },
+  { name:'Maldives', ar:'المالديف', country:'Maldives', countryAr:'المالديف', sar:5900, tone:'t2' },
+  { name:'AlUla', ar:'العلا', country:'Saudi Arabia', countryAr:'السعودية', sar:1450, tone:'t3' },
+  { name:'Lisbon', ar:'لشبونة', country:'Portugal', countryAr:'البرتغال', sar:3800, tone:'t4' },
+  { name:'Dubai', ar:'دبي', country:'UAE', countryAr:'الإمارات', sar:1290, tone:'' },
+  { name:'Marrakech', ar:'مراكش', country:'Morocco', countryAr:'المغرب', sar:1990, tone:'t2' },
+];
+const TOURS = [
+  { en:'Bosphorus Sunset Cruise', ar:'رحلة غروب البوسفور', dest:'Istanbul', dEn:'3 hours', dAr:'٣ ساعات', sar:240, tone:'' },
+  { en:'AlUla Desert by Night', ar:'صحراء العلا ليلاً', dest:'AlUla', dEn:'4 hours', dAr:'٤ ساعات', sar:320, tone:'t2' },
+  { en:'Bali Rice Terrace Day', ar:'يوم في مدرجات الأرز ببالي', dest:'Bali', dEn:'8 hours', dAr:'٨ ساعات', sar:480, tone:'t3' },
+  { en:'Lisbon Food Walk', ar:'جولة الطعام في لشبونة', dest:'Lisbon', dEn:'3 hours', dAr:'٣ ساعات', sar:400, tone:'t4' },
+  { en:'Maldives Snorkel Day', ar:'يوم الغوص في المالديف', dest:'Maldives', dEn:'6 hours', dAr:'٦ ساعات', sar:900, tone:'' },
+  { en:'Kyoto Temples at Dawn', ar:'معابد كيوتو عند الفجر', dest:'Kyoto', dEn:'5 hours', dAr:'٥ ساعات', sar:690, tone:'t2' },
+  { en:'Amalfi Coast Boat Day', ar:'يوم قارب على ساحل أمالفي', dest:'Positano', dEn:'6 hours', dAr:'٦ ساعات', sar:790, tone:'t3' },
+  { en:'Dubai Desert Safari', ar:'سفاري الصحراء في دبي', dest:'Dubai', dEn:'6 hours', dAr:'٦ ساعات', sar:360, tone:'t4' },
+  { en:'Marrakech Medina Walk', ar:'جولة في سوق مراكش', dest:'Marrakech', dEn:'3 hours', dAr:'٣ ساعات', sar:260, tone:'' },
+];
+const CURRENCIES = [
+  { code:'SAR', country:'sa', name:'Saudi riyal', ar:'ريال سعودي', perSar:1 },
+  { code:'AED', country:'ae', name:'UAE dirham', ar:'درهم إماراتي', perSar:0.9793 },
+  { code:'QAR', country:'qa', name:'Qatari riyal', ar:'ريال قطري', perSar:0.9707 },
+  { code:'KWD', country:'kw', name:'Kuwaiti dinar', ar:'دينار كويتي', perSar:0.082 },
+  { code:'BHD', country:'bh', name:'Bahraini dinar', ar:'دينار بحريني', perSar:0.1003 },
+  { code:'OMR', country:'om', name:'Omani rial', ar:'ريال عماني', perSar:0.1026 },
+  { code:'USD', country:'us', name:'US dollar', ar:'دولار أمريكي', perSar:0.2667 },
+  { code:'EUR', country:'eu', name:'Euro', ar:'يورو', perSar:0.2451 },
+  { code:'GBP', country:'gb', name:'British pound', ar:'جنيه إسترليني', perSar:0.2113 },
+];
+
+/* ---------- helpers ---------- */
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => [...document.querySelectorAll(s)];
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+const slug = (v) => String(v).toLowerCase().replace(/[^a-z0-9]+/g, '-');
+const isoOf = (d) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const TODAY = (() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); })();
+const sameDay = (a, b) => a && b && a.getTime() === b.getTime();
+const waLink = (text) => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
+const photoHtml = (folder, name, tone, label) =>
+  `<div class="photo ${tone || ''}" aria-hidden="true"><span>${esc(label || name)}</span></div>`;
+
+/* ---------- currency ---------- */
+const storage = (() => { try { return window.localStorage; } catch (e) { return null; } })();
+let cur = (storage && storage.getItem('kv_currency')) || 'SAR';
+if (!CURRENCIES.some((c) => c.code === cur)) cur = 'SAR';
+const AR_SYM = { SAR:'ر.س', AED:'د.إ', QAR:'ر.ق', KWD:'د.ك', BHD:'د.ب', OMR:'ر.ع', USD:'$', EUR:'€', GBP:'£' };
+function money(sar) {
+  const c = CURRENCIES.find((x) => x.code === cur);
+  const amount = sar * c.perSar;
+  if (IS_AR) return `${new Intl.NumberFormat('ar-SA', { maximumFractionDigits:0 }).format(amount)} ${AR_SYM[c.code] || c.code}`;
+  return new Intl.NumberFormat(LOCALE, { style:'currency', currency:c.code, maximumFractionDigits:0 }).format(amount);
+}
+function setCurrencyButton() {
+  const c = CURRENCIES.find((x) => x.code === cur);
+  $('#curCode').textContent = c.code;
+}
+function buildCurrencyList() {
+  $('#curList').innerHTML = CURRENCIES.map((c) => `
+    <li><button type="button" role="option" data-code="${c.code}" aria-selected="${c.code === cur}">
+      <b>${c.code}</b><small>${IS_AR ? c.ar : c.name}</small>
+    </button></li>`).join('');
+}
+function setCurrency(code) {
+  cur = code;
+  try { if (storage) storage.setItem('kv_currency', code); } catch (e) { /* storage blocked: keep the choice for this visit only */ }
+  setCurrencyButton();
+  renderCards();
+  $$('#curList button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.code === code)));
+}
+
+/* ---------- cards ---------- */
+function renderCards() {
+  $('#destGrid').innerHTML = DESTINATIONS.map((d) => `
+    <a class="card" href="/packages/?destination=${encodeURIComponent(d.name)}">
+      ${photoHtml('destinations', d.name, d.tone, IS_AR ? d.ar : d.name)}
+      <div class="cbody">
+        <h3>${IS_AR ? d.ar : d.name}</h3>
+        <div class="cmeta">${esc(IS_AR ? d.countryAr : d.country)}</div>
+        <div class="cfoot">
+          <span class="price"><small>${TX.from2}</small>${money(d.sar)}</span>
+          <span class="btn">${TX.holidaysFor} ${IS_AR ? d.ar : d.name}</span>
+        </div>
+      </div>
+    </a>`).join('');
+
+  loadTours();
+}
+
+/* ---------- airports ---------- */
+let airports = [];
+const regionNames = new Intl.DisplayNames([LOCALE], { type:'region' });
+function countryOf(code) { try { return regionNames.of(code) || code; } catch { return code; } }
+
+function airportMatches(query) {
+  const q = query.trim().toLowerCase();
+  if (!q) return airports.slice(0, 400);
+  const out = [];
+  for (const a of airports) {
+    if (a.city.toLowerCase().includes(q) || a.code.toLowerCase() === q || a.code.toLowerCase().startsWith(q) || a.name.toLowerCase().includes(q)) {
+      out.push(a);
+      if (out.length >= 400) break;
+    }
+  }
+  return out;
+}
+
+function bindPlace(which) {
+  const input = $(`#${which}`);
+  const list = $(`#sug${which === 'from' ? 'From' : 'To'}`);
+  const pick = (a) => {
+    state[which] = a;
+    input.value = a.code ? `${a.city} (${a.code})` : a.city;
+    list.hidden = true;
+    setError('');
+  };
+  const draw = () => {
+    if (!airports.length) { list.hidden = true; return; }
+    const matches = airportMatches(input.value);
+    list.innerHTML = matches.length ? matches.map((a, i) => `
+      <li><button type="button" data-i="${i}" class="${i === 0 ? 'act' : ''}">
+        <strong>${esc(a.city)} (${esc(a.code)})</strong>
+        <small>${esc(a.name)} · ${esc(countryOf(a.country))}</small>
+      </button></li>`).join('') : `<li><button type="button" disabled>${TX.noMatch}</button></li>`;
+    list.hidden = false;
+    list._items = matches;
+  };
+  input.addEventListener('focus', () => { closeOverlays(); draw(); });
+  input.addEventListener('input', () => { state[which] = null; draw(); });
+  input.addEventListener('blur', () => setTimeout(() => { list.hidden = true; }, 160));
+  list.addEventListener('mousedown', (e) => {
+    const b = e.target.closest('button[data-i]');
+    if (!b) return;
+    e.preventDefault();
+    pick(list._items[Number(b.dataset.i)]);
+  });
+}
+
+/* ---------- state and tabs ---------- */
+const state = { tab:'stays', trip:'return', from:null, to:null, dep:null, ret:null, adults:2, children:0, calFor:null, view:new Date(TODAY.getFullYear(), TODAY.getMonth(), 1) };
+
+function setError(msg) {
+  const el = $('#formMsg');
+  el.textContent = msg || '';
+  el.hidden = !msg;
+  if (msg) { console.info('KeenVision search: ' + msg); el.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+}
+
+function showTab(tab) {
+  state.tab = tab;
+  $$('.tab').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
+  closeOverlays();
+  const flights = tab === 'flights';
+  const stays = tab === 'stays';
+  const visas = tab === 'visas';
+  const tours = tab === 'tours';
+  const packages = tab === 'packages';
+  $('#tripSeg').hidden = !flights;
+  $('#rowPlaces').hidden = visas;
+  $('#fFrom').hidden = !flights;
+  $('#fTo').hidden = false;
+  $('#rowDates').hidden = visas;
+  $('#fDep').hidden = visas;
+  $('#fRet').hidden = !((flights && state.trip === 'return') || stays);
+  $('#fGuests').hidden = visas;
+  $('#lTo').textContent = visas ? TX.country : TX.destination;
+  $('#lDep').textContent = stays ? TX.checkin : (flights ? TX.depart : (packages ? TX.travelDate : TX.date));
+  $('#lRet').textContent = stays ? TX.checkout : TX.ret;
+  $('#goBtn').textContent = visas ? (IS_AR ? 'ابدأ طلب التأشيرة' : 'Start a visa enquiry') : (tours ? TX.askTour : TX.search);
+  $('#from').placeholder = IS_AR ? 'مدينة أو مطار' : 'City or airport';
+  $('#to').placeholder = IS_AR ? 'مدينة أو وجهة' : 'City or destination';
+  renderDates();
+  setError('');
+}
+
+/* ---------- dates ---------- */
+function fmtDate(d) {
+  return d ? new Intl.DateTimeFormat(LOCALE, { day:'numeric', month:'short', year:'numeric' }).format(d) : TX.addDate;
+}
+function renderDates() {
+  $('#btnDep').textContent = fmtDate(state.dep);
+  $('#btnRet').textContent = fmtDate(state.ret);
+  $('#btnGuests').textContent = TX.guestsTxt(state.adults, state.children);
+}
+
+function placePop(anchor) {
+  anchor.scrollIntoView({ block:'center' });
+  const pop = $('#pop');
+  pop.hidden = false;
+  const r = anchor.getBoundingClientRect();
+  const w = pop.offsetWidth || 336, h = pop.offsetHeight || 360;
+  const left = Math.max(12, Math.min(r.left, window.innerWidth - w - 12));
+  const below = r.bottom + 10;
+  const preferred = below + h > window.innerHeight ? r.top - h - 10 : below;
+  const top = Math.max(12, Math.min(preferred, window.innerHeight - h - 12));
+  pop.style.left = `${left}px`;
+  pop.style.top = `${top}px`;
+}
+
+function closeOverlays() {
+  $('#pop').hidden = true;
+  $$('.sug').forEach((s) => { s.hidden = true; });
+  $$('.fld').forEach((f) => f.classList.remove('open'));
+  state.calFor = null;
+}
+
+function openCalendar(which, anchor) {
+  closeOverlays();
+  state.calFor = which;
+  const base = (which === 'dep' ? state.dep : state.ret) || state.dep || TODAY;
+  state.view = new Date(base.getFullYear(), base.getMonth(), 1);
+  anchor.closest('.fld').classList.add('open');
+  drawCalendar();
+  placePop(anchor);
+}
+
+function drawCalendar() {
+  const y = state.view.getFullYear(), m = state.view.getMonth();
+  const title = new Intl.DateTimeFormat(LOCALE, { month:'long', year:'numeric' }).format(state.view);
+  const wdFmt = new Intl.DateTimeFormat(LOCALE, { weekday:'short' });
+  let head = '';
+  for (let i = 0; i < 7; i += 1) head += `<div class="wd">${wdFmt.format(new Date(2024, 0, 7 + i))}</div>`;
+  const first = new Date(y, m, 1).getDay();
+  const count = new Date(y, m + 1, 0).getDate();
+  let cells = '';
+  for (let i = 0; i < first; i += 1) cells += '<span></span>';
+  const min = state.calFor === 'ret' && state.dep ? new Date(state.dep.getTime() + 864e5) : TODAY;
+  for (let d = 1; d <= count; d += 1) {
+    const date = new Date(y, m, d);
+    const cls = ['day',
+      (sameDay(date, state.dep) || sameDay(date, state.ret)) ? 'sel' : '',
+      (state.dep && state.ret && state.trip === 'return' && date > state.dep && date < state.ret) ? 'range' : '',
+      sameDay(date, TODAY) ? 'today' : ''].join(' ');
+    cells += `<button type="button" class="${cls}" data-date="${date.getTime()}" ${date < min ? 'disabled' : ''}>${d}</button>`;
+  }
+  const hint = state.calFor === 'dep' ? (IS_AR ? 'اختر تاريخ المغادرة' : 'Choose the start date') : (IS_AR ? 'اختر تاريخ العودة' : 'Choose the end date');
+  $('#pop').innerHTML = `
+    <div class="cal-head"><button type="button" class="iconbtn" data-nav="-1" aria-label="previous">‹</button><b>${title}</b><button type="button" class="iconbtn" data-nav="1" aria-label="next">›</button></div>
+    <div class="cal">${head}${cells}</div><p class="pop-foot">${hint}</p>`;
+  $('#pop').scrollTop = 0;
+}
+
+function openGuests(anchor) {
+  closeOverlays();
+  anchor.closest('.fld').classList.add('open');
+  drawGuests();
+  placePop(anchor);
+}
+
+function drawGuests() {
+  const row = (key, label, sub, min, max) => `
+    <div class="grow"><div><b>${label}</b><small>${sub}</small></div>
+    <div class="ctr"><button type="button" data-g="${key}" data-d="-1" ${state[key] <= min ? 'disabled' : ''} aria-label="less">−</button>
+    <span>${state[key]}</span>
+    <button type="button" data-g="${key}" data-d="1" ${state[key] >= max || state.adults + state.children >= 9 ? 'disabled' : ''} aria-label="more">+</button></div></div>`;
+  $('#pop').innerHTML = row('adults', TX.adults, TX.adultsSub, 1, 9) + row('children', TX.children, TX.childrenSub, 0, 8)
+    + `<button type="button" class="done" data-done="1">${TX.done}</button>`;
+}
+
+/* ---------- search ---------- */
+function validateAndGo(e) {
+  e.preventDefault();
+  closeOverlays();
+  const tab = state.tab;
+  if (tab === 'visas') { location.href = '/visas/'; return; }
+  if (tab === 'tours') {
+    const dest = state.to ? (state.to.city || state.to.name) : $('#to').value.trim();
+    const date = state.dep ? isoOf(state.dep) : '';
+    const parts = [IS_AR ? 'مرحباً KeenVision، أريد السؤال عن جولة.' : 'Hello KeenVision, I would like to ask about a tour.'];
+    if (dest) parts.push(IS_AR ? `الوجهة: ${dest}.` : `Destination: ${dest}.`);
+    if (date) parts.push(IS_AR ? `التاريخ: ${date}.` : `Date: ${date}.`);
+    parts.push(IS_AR ? `المسافرون: ${TX.guestsTxt(state.adults, state.children)}.` : `Travellers: ${TX.guestsTxt(state.adults, state.children)}.`);
+    location.href = waLink(parts.join(' '));
+    return;
+  }
+  if (tab === 'packages') {
+    const dest = state.to ? (state.to.city || state.to.name) : $('#to').value.trim();
+    if (!dest) { setError(TX.pickDest); return; }
+    const q = new URLSearchParams({ destination: dest });
+    if (state.dep) q.set('date', isoOf(state.dep));
+    location.href = `/packages/?${q}`;
+    return;
+  }
+  if (tab === 'stays') {
+    const dest = state.to ? (state.to.city || state.to.name) : $('#to').value.trim();
+    if (!dest) { setError(TX.pickDest); return; }
+    if (!state.dep) { setError(TX.pickStart); return; }
+    if (!state.ret || state.ret <= state.dep) { setError(TX.pickEnd); return; }
+    const q = new URLSearchParams({ type:'hotel', destination:dest, depart:isoOf(state.dep), return:isoOf(state.ret), adults:state.adults, children:state.children });
+    location.href = `/compare/?${q}`;
+    return;
+  }
+  // flights
+  if (!state.from) { setError(TX.pickFrom); return; }
+  if (!state.to) { setError(TX.pickTo); return; }
+  if (!state.dep) { setError(TX.pickDate); return; }
+  if (state.trip === 'return' && (!state.ret || state.ret <= state.dep)) { setError(TX.pickReturn); return; }
+  const q = new URLSearchParams({ type:'flight', from:state.from.code, to:state.to.code, depart:isoOf(state.dep), adults:state.adults, children:state.children, trip: state.trip === 'return' ? 'return' : 'oneway' });
+  if (state.trip === 'return') q.set('return', isoOf(state.ret));
+  console.info('KeenVision search: opening ' + `/compare/?${q}`);
+  location.href = `/compare/?${q}`;
+}
+
+/* ---------- wiring ---------- */
+function init() {
+  buildCurrencyList();
+  setCurrencyButton();
+  // Keep fixed suggestion/date popups above the sticky header. The hero is its own
+  // stacking context for the half-width background photo, so nested z-index values
+  // cannot lift these overlays out of the hero layer.
+  document.body.appendChild($('#pop'));
+  renderCards();
+  renderDates();
+  showTab('stays');
+  $('#curBtn').addEventListener('click', () => { const list = $('#curList'); list.hidden = !list.hidden; });
+  $('#curList').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-code]');
+    if (!b) return;
+    setCurrency(b.dataset.code);
+    $('#curList').hidden = true;
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.cur-wrap')) $('#curList').hidden = true;
+    if (!e.target.closest('.fld') && !e.target.closest('#pop')) closeOverlays();
+  });
+  $$('.tab').forEach((b) => b.addEventListener('click', () => showTab(b.dataset.tab)));
+  $$('input[name="trip"]').forEach((r) => r.addEventListener('change', () => { state.trip = r.value; showTab(state.tab); }));
+  $('#btnDep').addEventListener('click', (e) => openCalendar('dep', e.currentTarget));
+  $('#btnRet').addEventListener('click', (e) => openCalendar('ret', e.currentTarget));
+  $('#btnGuests').addEventListener('click', (e) => openGuests(e.currentTarget));
+  $('#pop').addEventListener('click', (e) => {
+    // Popup actions redraw their own contents. Stop bubbling before the document's outside-click handler
+    // sees the now-detached button and mistakenly closes the popup.
+    e.stopPropagation();
+    const nav = e.target.closest('[data-nav]');
+    if (nav) { state.view = new Date(state.view.getFullYear(), state.view.getMonth() + Number(nav.dataset.nav), 1); drawCalendar(); return; }
+    const day = e.target.closest('[data-date]');
+    if (day) {
+      const date = new Date(Number(day.dataset.date));
+      if (state.calFor === 'dep') { state.dep = date; if (state.ret && state.ret <= date) state.ret = null; }
+      else state.ret = date;
+      renderDates();
+      setError('');
+      const needsReturn = state.calFor === 'dep' && !state.ret && (state.tab === 'stays' || (state.tab === 'flights' && state.trip === 'return'));
+      if (needsReturn) openCalendar('ret', $('#btnRet')); else closeOverlays();
+      return;
+    }
+    const g = e.target.closest('[data-g]');
+    if (g) {
+      const key = g.dataset.g;
+      state[key] = Math.max(key === 'adults' ? 1 : 0, state[key] + Number(g.dataset.d));
+      if (state.adults + state.children > 9) state[key] -= 1;
+      renderDates();
+      drawGuests();
+      return;
+    }
+    if (e.target.closest('[data-done]')) { closeOverlays(); renderDates(); }
+  });
+  $('#search').addEventListener('submit', validateAndGo);
+  $('#search')._bound = true;
+  $('#planBtn').addEventListener('click', () => {
+    $('#search').scrollIntoView({ behavior:'smooth', block:'center' });
+    setTimeout(() => $('#to').focus({ preventScroll:true }), 400);
+  });
+  bindPlace('from');
+  bindPlace('to');
+
+  fetch('/data/airports.json').then((r) => r.json()).then((rows) => {
+    airports = rows.map((r) => ({ code:r.i, city:r.c.split(',')[0].trim(), name:r.n, country:r.k }));
+    $('#from').placeholder = IS_AR ? 'مدينة أو مطار' : 'City or airport';
+  }).catch(() => { setError(TX.unavailable); });
+}
+/* v9: static text, menu, search layout, holidays */
+Object.assign(T.en,{nAccount:'Account',nHolidays:'Holidays',nVisas:'Visas',nHelp:'Help',holEyebrow:'Holidays',holTitle:'Holidays for every budget',
+  holNote:'Hotel and flight packages, with the length, hotel and price shown up front.',holAll:'See all holidays',
+  toursAll:'See all tours',helpEyebrow:'Visas and help',helpTitle:'Everything else you may need',
+  hcVisaT:'Visa enquiry',hcVisaD:'Requirements and fees explained for your nationality.',
+  hcBookT:'Find my booking',hcBookD:'Check a booking with your reference and email.',
+  hcHelpT:'Help and questions',hcHelpD:'Answers about searching, booking, prices and cancellations.',
+  hcTermsT:'Terms and refunds',hcTermsD:'How bookings, cancellations and refunds work.',hcPrivacy:'Privacy',
+  seeHoliday:'View holiday',illustrative:'Illustrative offer',holUnavailable:'Holidays could not be loaded right now.',
+  noHolidays:'No holidays to show yet.',langSwitch:'العربية'});
+Object.assign(T.ar,{nAccount:'حسابي',nHolidays:'العطلات',nVisas:'التأشيرات',nHelp:'المساعدة',holEyebrow:'العطلات',holTitle:'عطلات تناسب كل ميزانية',
+  holNote:'باقات طيران وفندق، مع المدة والفندق والسعر ظاهرة من البداية.',holAll:'عرض كل العطلات',
+  toursAll:'عرض كل الجولات',helpEyebrow:'التأشيرات والمساعدة',helpTitle:'كل ما قد تحتاجه أيضاً',
+  hcVisaT:'طلب تأشيرة',hcVisaD:'شرح المتطلبات والرسوم حسب جنسيتك.',
+  hcBookT:'ابحث عن حجزي',hcBookD:'تحقق من حجزك برقم المرجع والبريد الإلكتروني.',
+  hcHelpT:'المساعدة والأسئلة',hcHelpD:'إجابات عن البحث والحجز والأسعار والإلغاء.',
+  hcTermsT:'الشروط والاسترداد',hcTermsD:'كيف تعمل الحجوزات والإلغاءات والاسترداد.',hcPrivacy:'الخصوصية',
+  seeHoliday:'عرض العطلة',illustrative:'عرض توضيحي',holUnavailable:'تعذر تحميل العطلات الآن.',
+  noHolidays:'لا توجد عطلات لعرضها بعد.',langSwitch:'English'});
+
+function applyStatic(){
+  document.querySelectorAll('[data-i]').forEach((el)=>{
+    const v=TX[el.dataset.i];
+    if(typeof v==='string') el.textContent=v;
+  });
+  const lang=document.getElementById('langLink');
+  if(lang){
+    lang.href=IS_AR?'/':'/ar/';
+    lang.textContent=IS_AR?'English':'العربية';
+    lang.setAttribute('hreflang',IS_AR?'en':'ar');
+  }
+  document.querySelectorAll('.cur-list button').forEach(()=>{});
+  buildCurrencyList();
+  setCurrencyButton();
+  renderCards();
+  renderDates();
+  showTab(state.tab);
+  layoutRows();
+}
+
+function layoutRows(){
+  const visible=(sel)=>[...document.querySelectorAll(sel+' > .fld')].filter((f)=>!f.hidden).length;
+  document.getElementById('rowPlaces').dataset.n=String(Math.max(1,visible('#rowPlaces')));
+  document.getElementById('rowDates').dataset.n=String(Math.max(1,visible('#rowDates')));
+}
+
+async function loadHolidays(){
+  const grid=document.getElementById('holidayGrid');
+  const note=document.getElementById('holidayNote');
+  try{
+    const res=await fetch(`/api/packages?category=package&lang=${IS_AR?'ar':'en'}`);
+    const data=await res.json();
+    if(!res.ok) throw new Error('unavailable');
+    const list=data.packages.filter((p)=>p.status==='available').slice(0,6);
+    if(!list.length){ grid.innerHTML=''; note.textContent=TX.noHolidays; note.hidden=false; return; }
+    grid.innerHTML=list.map((p)=>{
+      const name=p.title;
+      return `<article class="card">
+        ${photoHtml('holidays', name, '')}
+        <div class="cbody">
+          <h3>${esc(name)}</h3>
+          <div class="cmeta">${esc(p.destination)}, ${esc(p.country)} · ${esc(p.duration_label||(p.duration_nights+' '+(IS_AR?'ليلة':'nights')))}</div>
+          <div class="cfoot">
+            <span class="price"><small>${TX.from2}</small>${money(Number(p.price_per_person))}</span>
+            <a class="btn" href="${IS_AR?'/ar':''}/packages/?id=${encodeURIComponent(p.id)}">${TX.seeHoliday}</a>
+          </div>
+          ${data.source==='sample'?`<small class="cmeta">${TX.illustrative}</small>`:''}
+        </div>
+      </article>`;
+    }).join('');
+    if(data.source==='sample'){ note.textContent=IS_AR?'الأسعار والعطلات المعروضة توضيحية حتى تؤكدها.':'Holidays shown are illustrative until confirmed.'; note.hidden=false; }
+  }catch(e){
+    grid.innerHTML=''; note.textContent=TX.holUnavailable; note.hidden=false;
+  }
+}
+
+async function loadTours() {
+  const grid = document.getElementById('tourGrid');
+  try {
+    const res = await fetch(`/api/packages?category=tour&lang=${IS_AR ? 'ar' : 'en'}`);
+    const data = await res.json();
+    if (!res.ok) throw new Error('unavailable');
+    const list = data.packages.filter((p) => p.status === 'available');
+    grid.innerHTML = list.map((t) => `
+      <article class="card">
+        ${photoHtml('tours', t.title_en || t.title, '', t.title)}
+        <div class="cbody">
+          <h3>${esc(t.title)}</h3>
+          <div class="cmeta">${esc(t.destination)}${t.duration_label ? ' · ' + esc(t.duration_label) : ''}</div>
+          <div class="cfoot">
+            <span class="price"><small>${TX.from2}</small>${money(Number(t.price_per_person))}</span>
+            <a class="btn" href="${IS_AR ? '/ar' : ''}/packages/?id=${encodeURIComponent(t.id)}">${TX.viewTour}</a>
+          </div>
+        </div>
+      </article>`).join('');
+  } catch (e) {
+    grid.innerHTML = `<p class="foot-note">${IS_AR ? 'تعذر تحميل الجولات الآن.' : 'Tours could not be loaded right now.'}</p>`;
+  }
+}
+
+function setupMenu(){
+  const btn=document.getElementById('menuBtn');
+  const nav=document.getElementById('nav');
+  btn.addEventListener('click',()=>{
+    const open=!nav.classList.contains('open');
+    nav.classList.toggle('open',open);
+    btn.setAttribute('aria-expanded',String(open));
+  });
+  nav.addEventListener('click',(e)=>{
+    if(e.target.closest('a')){ nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+  });
+}
+
+const _origShowTab=showTab;
+showTab=function(tab){ _origShowTab(tab); layoutRows(); };
+const _origInit=init;
+init=function(){
+  try { _origInit(); } catch (e) { console.error('KeenVision setup error:', e); }
+  if (!$('#search')._bound) { $('#search').addEventListener('submit', validateAndGo); }
+  applyStatic();
+  setupMenu();
+  loadHolidays();
+  window.addEventListener('resize',layoutRows);
+};
+init();
+</script>
+</body>
+</html>

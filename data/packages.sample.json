@@ -1,0 +1,802 @@
+{
+  "notice": "ILLUSTRATIVE SAMPLE OFFERS. Not commercially verified. Shown only when the package database is not connected. Prices, inclusions and dates are placeholders for demonstration.",
+  "packages": [
+    {
+      "id": "sample-istanbul-classic",
+      "title": "Istanbul Classic",
+      "destination": "Istanbul",
+      "country": "Turkey",
+      "description": "Five nights in the old city and along the Bosphorus, with a guided walk through the Sultanahmet district and a sunset cruise.",
+      "duration_nights": 5,
+      "hotel_stars": 4,
+      "departure_city": "Riyadh",
+      "price_per_person": 2350,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "4-star hotel, breakfast daily",
+        "Return airport transfers",
+        "Guided walk in Sultanahmet",
+        "Bosphorus sunset cruise"
+      ],
+      "excluded": [
+        "International flights",
+        "Lunch and dinner",
+        "Visa fees",
+        "Travel insurance"
+      ],
+      "category": "package",
+      "duration_label": "5 nights",
+      "title_ar": "إسطنبول الكلاسيكية",
+      "destination_ar": "إسطنبول",
+      "country_ar": "تركيا",
+      "description_ar": "خمس ليالٍ في المدينة القديمة وعلى ضفاف البوسفور، مع جولة مرشدة في منطقة السلطان أحمد ورحلة لمشاهدة الغروب.",
+      "duration_label_ar": "٥ ليالٍ",
+      "included_ar": [
+        "فندق ٤ نجوم مع الإفطار يومياً",
+        "نقل ذهاب وعودة من المطار",
+        "جولة مرشدة في السلطان أحمد",
+        "رحلة غروب على البوسفور"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران الدولي",
+        "الغداء والعشاء",
+        "رسوم التأشيرة",
+        "تأمين السفر"
+      ]
+    },
+    {
+      "id": "sample-maldives-escape",
+      "title": "Maldives Escape",
+      "destination": "Maldives",
+      "country": "Maldives",
+      "description": "Six nights in a beachfront resort with half-board dining and a seaplane transfer to the island.",
+      "duration_nights": 6,
+      "hotel_stars": 5,
+      "departure_city": "Riyadh",
+      "price_per_person": 5900,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "5-star beach resort, half-board",
+        "Seaplane transfer",
+        "Snorkelling equipment"
+      ],
+      "excluded": [
+        "International flights",
+        "Spa treatments",
+        "Water sports",
+        "Travel insurance"
+      ],
+      "category": "package",
+      "duration_label": "6 nights",
+      "title_ar": "هروب إلى المالديف",
+      "destination_ar": "المالديف",
+      "country_ar": "المالديف",
+      "description_ar": "ستّ ليالٍ في منتجع على الشاطئ مع وجبات نصف إقامة ورحلة بطائرة مائية إلى الجزيرة.",
+      "duration_label_ar": "٦ ليالٍ",
+      "included_ar": [
+        "منتجع شاطئي ٥ نجوم بنصف إقامة",
+        "نقل بالطائرة المائية",
+        "معدات الغوص السطحي"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران الدولي",
+        "جلسات السبا",
+        "رياضات المياه",
+        "تأمين السفر"
+      ]
+    },
+    {
+      "id": "sample-alula-desert",
+      "title": "AlUla Desert Retreat",
+      "destination": "AlUla",
+      "country": "Saudi Arabia",
+      "description": "Three nights among the rock formations of AlUla, with a guided heritage tour and a desert dinner under the stars.",
+      "duration_nights": 3,
+      "hotel_stars": 4,
+      "departure_city": "Riyadh",
+      "price_per_person": 1450,
+      "currency": "SAR",
+      "date_mode": "fixed",
+      "available_from": "2099-02-01",
+      "available_to": "2099-02-01",
+      "status": "available",
+      "included": [
+        "4-star desert lodge, breakfast",
+        "Guided heritage tour",
+        "Desert dinner"
+      ],
+      "excluded": [
+        "Transport to AlUla",
+        "Lunch",
+        "Travel insurance"
+      ],
+      "category": "package",
+      "duration_label": "3 nights",
+      "title_ar": "ملاذ العلا الصحراوي",
+      "destination_ar": "العلا",
+      "country_ar": "السعودية",
+      "description_ar": "ثلاث ليالٍ بين التكوينات الصخرية في العلا، مع جولة تراثية مرشدة وعشاء صحراوي تحت النجوم.",
+      "duration_label_ar": "٣ ليالٍ",
+      "included_ar": [
+        "نزل صحراوي ٤ نجوم مع الإفطار",
+        "جولة تراثية مرشدة",
+        "عشاء صحراوي"
+      ],
+      "excluded_ar": [
+        "النقل إلى العلا",
+        "الغداء",
+        "تأمين السفر"
+      ]
+    },
+    {
+      "id": "sample-lisbon-food",
+      "title": "Lisbon City & Food",
+      "destination": "Lisbon",
+      "country": "Portugal",
+      "description": "Four nights in central Lisbon with a food walk through the historic neighbourhoods and a day trip to Sintra.",
+      "duration_nights": 4,
+      "hotel_stars": 4,
+      "departure_city": "Jeddah",
+      "price_per_person": 3800,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "4-star city hotel, breakfast",
+        "Food walking tour",
+        "Sintra day trip with guide"
+      ],
+      "excluded": [
+        "International flights",
+        "Dinners",
+        "Visa fees"
+      ],
+      "category": "package",
+      "duration_label": "4 nights",
+      "title_ar": "لشبونة: المدينة والطعام",
+      "destination_ar": "لشبونة",
+      "country_ar": "البرتغال",
+      "description_ar": "أربع ليالٍ في وسط لشبونة، مع جولة طعام في الأحياء التاريخية ورحلة يوم إلى سينترا.",
+      "duration_label_ar": "٤ ليالٍ",
+      "included_ar": [
+        "فندق مدينة ٤ نجوم مع الإفطار",
+        "جولة طعام سيراً على الأقدام",
+        "رحلة يوم إلى سينترا مع مرشد"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران الدولي",
+        "العشاء",
+        "رسوم التأشيرة"
+      ]
+    },
+    {
+      "id": "sample-kyoto-temples",
+      "title": "Kyoto in Spring",
+      "destination": "Kyoto",
+      "country": "Japan",
+      "description": "Five nights in traditional and modern Kyoto, with guided temple visits at dawn and a tea ceremony.",
+      "duration_nights": 5,
+      "hotel_stars": 4,
+      "departure_city": "Riyadh",
+      "price_per_person": 4100,
+      "currency": "SAR",
+      "date_mode": "fixed",
+      "available_from": "2099-03-25",
+      "available_to": "2099-03-25",
+      "status": "available",
+      "included": [
+        "4-star hotel, breakfast",
+        "Dawn temple visits with guide",
+        "Tea ceremony"
+      ],
+      "excluded": [
+        "International flights",
+        "Lunches",
+        "Japan Rail passes"
+      ],
+      "category": "package",
+      "duration_label": "5 nights",
+      "title_ar": "كيوتو في الربيع",
+      "destination_ar": "كيوتو",
+      "country_ar": "اليابان",
+      "description_ar": "خمس ليالٍ في كيوتو التقليدية والحديثة، مع زيارات مرشدة للمعابد عند الفجر وحفل شاي تقليدي.",
+      "duration_label_ar": "٥ ليالٍ",
+      "included_ar": [
+        "فندق ٤ نجوم مع الإفطار",
+        "زيارات للمعابد عند الفجر مع مرشد",
+        "حفل الشاي"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران الدولي",
+        "الغداء",
+        "تذاكر القطار الياباني"
+      ]
+    },
+    {
+      "id": "sample-tbilisi-wine",
+      "title": "Tbilisi & Wine Country",
+      "destination": "Tbilisi",
+      "country": "Georgia",
+      "description": "Four nights in Tbilisi with a day trip to the wine regions and a visit to a historic bathhouse.",
+      "duration_nights": 4,
+      "hotel_stars": 3,
+      "departure_city": "Dammam",
+      "price_per_person": 2100,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "3-star hotel, breakfast",
+        "Wine region day trip with guide"
+      ],
+      "excluded": [
+        "International flights",
+        "Lunches and dinners",
+        "Travel insurance"
+      ],
+      "category": "package",
+      "duration_label": "4 nights",
+      "title_ar": "تبليسي ومزارع النبيذ",
+      "destination_ar": "تبليسي",
+      "country_ar": "جورجيا",
+      "description_ar": "أربع ليالٍ في تبليسي، مع رحلة يوم إلى مناطق النبيذ وزيارة حمّام تاريخي.",
+      "duration_label_ar": "٤ ليالٍ",
+      "included_ar": [
+        "فندق ٣ نجوم مع الإفطار",
+        "رحلة يوم إلى مناطق النبيذ مع مرشد"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران الدولي",
+        "الغداء والعشاء",
+        "تأمين السفر"
+      ]
+    },
+    {
+      "id": "sample-riyadh-heritage-day",
+      "title": "Riyadh Heritage Day",
+      "destination": "Riyadh",
+      "country": "Saudi Arabia",
+      "description": "A full day with a guide through the old town of Diriyah, a traditional lunch and an evening at the Edge of the World.",
+      "duration_nights": 1,
+      "hotel_stars": 0,
+      "departure_city": "Riyadh",
+      "price_per_person": 390,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "Guided day tour",
+        "Lunch",
+        "Transport within the city"
+      ],
+      "excluded": [
+        "Hotel",
+        "Personal spending"
+      ],
+      "category": "package",
+      "duration_label": "1 night",
+      "title_ar": "يوم الرياض التراثي",
+      "destination_ar": "الرياض",
+      "country_ar": "السعودية",
+      "description_ar": "يوم كامل مع مرشد في حي الدرعية القديم، وغداء تقليدي، ومساء عند حافة العالم.",
+      "duration_label_ar": "ليلة واحدة",
+      "included_ar": [
+        "جولة يومية مع مرشد",
+        "الغداء",
+        "النقل داخل المدينة"
+      ],
+      "excluded_ar": [
+        "الفندق",
+        "المصروفات الشخصية"
+      ]
+    },
+    {
+      "id": "sample-dubai-weekend",
+      "title": "Dubai Weekend Escape",
+      "destination": "Dubai",
+      "country": "UAE",
+      "description": "Three nights in a central hotel with a desert safari and a waterfront dinner. A short flight for a long weekend.",
+      "duration_nights": 3,
+      "hotel_stars": 4,
+      "departure_city": "Riyadh",
+      "price_per_person": 1290,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "4-star hotel, breakfast",
+        "Desert safari",
+        "Airport transfers"
+      ],
+      "excluded": [
+        "Flights",
+        "Dinners",
+        "Travel insurance"
+      ],
+      "category": "package",
+      "duration_label": "3 nights",
+      "title_ar": "عطلة نهاية أسبوع في دبي",
+      "destination_ar": "دبي",
+      "country_ar": "الإمارات",
+      "description_ar": "ثلاث ليالٍ في فندق وسط المدينة، مع سفاري في الصحراء وعشاء على الواجهة المائية. رحلة قصيرة لعطلة نهاية أسبوع طويلة.",
+      "duration_label_ar": "٣ ليالٍ",
+      "included_ar": [
+        "فندق ٤ نجوم مع الإفطار",
+        "سفاري الصحراء",
+        "النقل من المطار وإليه"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران",
+        "العشاء",
+        "تأمين السفر"
+      ]
+    },
+    {
+      "id": "sample-doha-city-break",
+      "title": "Doha City Break",
+      "destination": "Doha",
+      "country": "Qatar",
+      "description": "Three nights on the Corniche with a museum visit, a dhow cruise and time in the souq.",
+      "duration_nights": 3,
+      "hotel_stars": 4,
+      "departure_city": "Dammam",
+      "price_per_person": 1450,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "4-star hotel, breakfast",
+        "Dhow cruise"
+      ],
+      "excluded": [
+        "Flights",
+        "Lunches and dinners"
+      ],
+      "category": "package",
+      "duration_label": "3 nights",
+      "title_ar": "استراحة في الدوحة",
+      "destination_ar": "الدوحة",
+      "country_ar": "قطر",
+      "description_ar": "ثلاث ليالٍ على الكورنيش، مع زيارة متحف ورحلة بالداو ووقت في السوق القديم.",
+      "duration_label_ar": "٣ ليالٍ",
+      "included_ar": [
+        "فندق ٤ نجوم مع الإفطار",
+        "رحلة بالداو"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران",
+        "الغداء والعشاء"
+      ]
+    },
+    {
+      "id": "sample-cairo-luxor",
+      "title": "Cairo & Luxor",
+      "destination": "Cairo",
+      "country": "Egypt",
+      "description": "Seven nights between the pyramids and the Nile, with a sleeper train and a private guide for the temples.",
+      "duration_nights": 7,
+      "hotel_stars": 4,
+      "departure_city": "Jeddah",
+      "price_per_person": 3400,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "Hotels with breakfast",
+        "Private guide for the temples",
+        "Sleeper train Cairo to Luxor"
+      ],
+      "excluded": [
+        "Flights",
+        "Visa fees",
+        "Lunches and dinners"
+      ],
+      "category": "package",
+      "duration_label": "7 nights",
+      "title_ar": "القاهرة والأقصر",
+      "destination_ar": "القاهرة",
+      "country_ar": "مصر",
+      "description_ar": "سبع ليالٍ بين الأهرامات والنيل، مع قطار ليلي ومرشد خاص للمعابد.",
+      "duration_label_ar": "٧ ليالٍ",
+      "included_ar": [
+        "فنادق مع الإفطار",
+        "مرشد خاص للمعابد",
+        "قطار ليلي من القاهرة إلى الأقصر"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران",
+        "رسوم التأشيرة",
+        "الغداء والعشاء"
+      ]
+    },
+    {
+      "id": "sample-bali-villa-retreat",
+      "title": "Bali Villa Retreat",
+      "destination": "Bali",
+      "country": "Indonesia",
+      "description": "Seven nights in a private pool villa in Ubud, with a rice terrace tour, a spa day and a cooking class.",
+      "duration_nights": 7,
+      "hotel_stars": 5,
+      "departure_city": "Riyadh",
+      "price_per_person": 4900,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "5-star private pool villa, breakfast",
+        "Rice terrace tour",
+        "Spa day",
+        "Cooking class"
+      ],
+      "excluded": [
+        "Flights",
+        "Dinners",
+        "Travel insurance"
+      ],
+      "category": "package",
+      "duration_label": "7 nights",
+      "title_ar": "ملاذ فيلا في بالي",
+      "destination_ar": "بالي",
+      "country_ar": "إندونيسيا",
+      "description_ar": "سبع ليالٍ في فيلا خاصة مع مسبح في أوبود، مع جولة في مدرجات الأرز ويوم سبا ودرس طبخ.",
+      "duration_label_ar": "٧ ليالٍ",
+      "included_ar": [
+        "فيلا خاصة مع مسبح ٥ نجوم مع الإفطار",
+        "جولة في مدرجات الأرز",
+        "يوم سبا",
+        "درس طبخ"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران",
+        "العشاء",
+        "تأمين السفر"
+      ]
+    },
+    {
+      "id": "sample-paris-spring",
+      "title": "Paris in Spring",
+      "destination": "Paris",
+      "country": "France",
+      "description": "Four nights near the Seine with a fixed spring departure, a Louvre visit and a Versailles day trip.",
+      "duration_nights": 4,
+      "hotel_stars": 4,
+      "departure_city": "Riyadh",
+      "price_per_person": 4600,
+      "currency": "SAR",
+      "date_mode": "fixed",
+      "available_from": "2099-04-05",
+      "available_to": "2099-04-05",
+      "status": "available",
+      "included": [
+        "4-star hotel, breakfast",
+        "Louvre entry",
+        "Versailles day trip"
+      ],
+      "excluded": [
+        "Flights",
+        "Lunches and dinners"
+      ],
+      "category": "package",
+      "duration_label": "4 nights",
+      "title_ar": "باريس في الربيع",
+      "destination_ar": "باريس",
+      "country_ar": "فرنسا",
+      "description_ar": "أربع ليالٍ قرب نهر السين، بموعد مغادرة ربيعي ثابت، مع زيارة اللوفر ورحلة يوم إلى فرساي.",
+      "duration_label_ar": "٤ ليالٍ",
+      "included_ar": [
+        "فندق ٤ نجوم مع الإفطار",
+        "دخول اللوفر",
+        "رحلة يوم إلى فرساي"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران",
+        "الغداء والعشاء"
+      ]
+    },
+    {
+      "id": "sample-swiss-alps",
+      "title": "Swiss Alps Explorer",
+      "destination": "Interlaken",
+      "country": "Switzerland",
+      "description": "Six nights in the Bernese Oberland with a mountain railway day, a lake cruise and a guided hike.",
+      "duration_nights": 6,
+      "hotel_stars": 4,
+      "departure_city": "Riyadh",
+      "price_per_person": 9800,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-06-01",
+      "available_to": "2099-09-30",
+      "status": "available",
+      "included": [
+        "4-star hotel, breakfast",
+        "Mountain railway day pass",
+        "Lake cruise",
+        "Guided hike"
+      ],
+      "excluded": [
+        "Flights",
+        "Dinners",
+        "Travel insurance"
+      ],
+      "category": "package",
+      "duration_label": "6 nights",
+      "title_ar": "مستكشف جبال الألب السويسرية",
+      "destination_ar": "إنترلاكن",
+      "country_ar": "سويسرا",
+      "description_ar": "ست ليالٍ في منطقة برنيز أوبرلاند، مع يوم بالقطار الجبلي ورحلة بحيرية ونزهة جبلية مرشدة.",
+      "duration_label_ar": "٦ ليالٍ",
+      "included_ar": [
+        "فندق ٤ نجوم مع الإفطار",
+        "تذكرة يوم للقطار الجبلي",
+        "رحلة بحيرية",
+        "نزهة جبلية مرشدة"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران",
+        "العشاء",
+        "تأمين السفر"
+      ]
+    },
+    {
+      "id": "sample-japan-cherry-blossom",
+      "title": "Japan Cherry Blossom",
+      "destination": "Tokyo",
+      "country": "Japan",
+      "description": "Eight nights between Tokyo and Kyoto in early April, with a bullet train transfer and a guided blossom walk.",
+      "duration_nights": 8,
+      "hotel_stars": 4,
+      "departure_city": "Riyadh",
+      "price_per_person": 12500,
+      "currency": "SAR",
+      "date_mode": "fixed",
+      "available_from": "2099-04-01",
+      "available_to": "2099-04-01",
+      "status": "available",
+      "included": [
+        "4-star hotels, breakfast",
+        "Bullet train Tokyo to Kyoto",
+        "Guided blossom walk"
+      ],
+      "excluded": [
+        "Flights",
+        "Lunches and dinners",
+        "Japan Rail pass"
+      ],
+      "category": "package",
+      "duration_label": "8 nights",
+      "title_ar": "اليابان وأزهار الكرز",
+      "destination_ar": "طوكيو",
+      "country_ar": "اليابان",
+      "description_ar": "ثماني ليالٍ بين طوكيو وكيوتو في أوائل أبريل، مع رحلة بالقطار السريع ونزهة مرشدة لمشاهدة الأزهار.",
+      "duration_label_ar": "٨ ليالٍ",
+      "included_ar": [
+        "فنادق ٤ نجوم مع الإفطار",
+        "القطار السريع من طوكيو إلى كيوتو",
+        "نزهة مرشدة لمشاهدة الأزهار"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران",
+        "الغداء والعشاء",
+        "تذكرة القطار الياباني"
+      ]
+    },
+    {
+      "id": "sample-morocco-desert",
+      "title": "Morocco Desert Tour",
+      "destination": "Marrakech",
+      "country": "Morocco",
+      "description": "Four nights from Marrakech to the Sahara, with a camel trek, a riad stay and a guided medina walk.",
+      "duration_nights": 4,
+      "hotel_stars": 3,
+      "departure_city": "Dammam",
+      "price_per_person": 1990,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "Riad and desert camp stays",
+        "Camel trek",
+        "Guided medina walk"
+      ],
+      "excluded": [
+        "Flights",
+        "Lunches and dinners"
+      ],
+      "category": "package",
+      "duration_label": "4 nights",
+      "title_ar": "رحلة الصحراء المغربية",
+      "destination_ar": "مراكش",
+      "country_ar": "المغرب",
+      "description_ar": "أربع ليالٍ من مراكش إلى الصحراء، مع رحلة بالجمال وإقامة في رياض وجولة مرشدة في المدينة القديمة.",
+      "duration_label_ar": "٤ ليالٍ",
+      "included_ar": [
+        "إقامة في رياض ومخيم صحراوي",
+        "رحلة بالجمال",
+        "جولة مرشدة في المدينة القديمة"
+      ],
+      "excluded_ar": [
+        "تذاكر الطيران",
+        "الغداء والعشاء"
+      ]
+    },
+    {
+      "id": "sample-tour-bosphorus-sunset",
+      "title": "Bosphorus Sunset Cruise",
+      "destination": "Istanbul",
+      "country": "Turkey",
+      "category": "tour",
+      "description": "Three hours on a private boat along the Bosphorus at sunset, with dinner on board and hotel pickup.",
+      "duration_nights": 1,
+      "duration_label": "3 hours",
+      "hotel_stars": 0,
+      "departure_city": "Istanbul",
+      "price_per_person": 240,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "Private boat",
+        "Dinner on board",
+        "Hotel pickup"
+      ],
+      "excluded": [
+        "Drinks beyond dinner"
+      ],
+      "title_ar": "رحلة غروب البوسفور",
+      "destination_ar": "إسطنبول",
+      "country_ar": "تركيا",
+      "description_ar": "ثلاث ساعات على قارب خاص في البوسفور عند الغروب، مع عشاء على متن القارب ونقل من الفندق.",
+      "duration_label_ar": "٣ ساعات",
+      "included_ar": [
+        "قارب خاص",
+        "عشاء على متن القارب",
+        "نقل من الفندق"
+      ],
+      "excluded_ar": [
+        "المشروبات الإضافية على العشاء"
+      ]
+    },
+    {
+      "id": "sample-tour-alula-night",
+      "title": "AlUla Desert by Night",
+      "destination": "AlUla",
+      "country": "Saudi Arabia",
+      "category": "tour",
+      "description": "Four hours with a local guide: stargazing among the rock formations and a desert dinner.",
+      "duration_nights": 1,
+      "duration_label": "4 hours",
+      "hotel_stars": 0,
+      "departure_city": "AlUla",
+      "price_per_person": 320,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "Local guide",
+        "Desert dinner",
+        "Telescope session"
+      ],
+      "excluded": [
+        "Transport to the meeting point"
+      ],
+      "title_ar": "صحراء العلا ليلاً",
+      "destination_ar": "العلا",
+      "country_ar": "السعودية",
+      "description_ar": "أربع ساعات مع مرشد محلي: مراقبة النجوم بين التكوينات الصخرية وعشاء صحراوي.",
+      "duration_label_ar": "٤ ساعات",
+      "included_ar": [
+        "مرشد محلي",
+        "عشاء صحراوي",
+        "جلسة مراقبة بالتلسكوب"
+      ],
+      "excluded_ar": [
+        "النقل إلى نقطة اللقاء"
+      ]
+    },
+    {
+      "id": "sample-tour-bali-terraces",
+      "title": "Bali Rice Terrace Day",
+      "destination": "Bali",
+      "country": "Indonesia",
+      "category": "tour",
+      "description": "A full day with a private driver: a temple visit, a terrace lunch and a waterfall stop at your own pace.",
+      "duration_nights": 1,
+      "duration_label": "8 hours",
+      "hotel_stars": 0,
+      "departure_city": "Ubud",
+      "price_per_person": 480,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "Private driver",
+        "Temple visit",
+        "Terrace lunch"
+      ],
+      "excluded": [
+        "Entrance fees"
+      ],
+      "title_ar": "يوم في مدرجات الأرز ببالي",
+      "destination_ar": "بالي",
+      "country_ar": "إندونيسيا",
+      "description_ar": "يوم كامل مع سائق خاص: زيارة معبد وغداء على المدرجات وتوقف عند شلال بالوتيرة التي تناسبك.",
+      "duration_label_ar": "٨ ساعات",
+      "included_ar": [
+        "سائق خاص",
+        "زيارة معبد",
+        "غداء على المدرجات"
+      ],
+      "excluded_ar": [
+        "رسوم الدخول"
+      ]
+    },
+    {
+      "id": "sample-tour-lisbon-food",
+      "title": "Lisbon Food Walk",
+      "destination": "Lisbon",
+      "country": "Portugal",
+      "category": "tour",
+      "description": "Three hours with a food historian and six tastings across the old town. Small groups of up to eight.",
+      "duration_nights": 1,
+      "duration_label": "3 hours",
+      "hotel_stars": 0,
+      "departure_city": "Lisbon",
+      "price_per_person": 400,
+      "currency": "SAR",
+      "date_mode": "flexible",
+      "available_from": "2099-01-01",
+      "available_to": "2099-12-31",
+      "status": "available",
+      "included": [
+        "Six tastings",
+        "Food historian guide"
+      ],
+      "excluded": [
+        "Drinks beyond tastings"
+      ],
+      "title_ar": "جولة الطعام في لشبونة",
+      "destination_ar": "لشبونة",
+      "country_ar": "البرتغال",
+      "description_ar": "ثلاث ساعات مع خبير في الطعام وست تذوقات في المدينة القديمة. مجموعات صغيرة حتى ثمانية أشخاص.",
+      "duration_label_ar": "٣ ساعات",
+      "included_ar": [
+        "ست تذوقات",
+        "مرشد خبير في الطعام"
+      ],
+      "excluded_ar": [
+        "المشروبات الإضافية على التذوق"
+      ]
+    }
+  ]
+}

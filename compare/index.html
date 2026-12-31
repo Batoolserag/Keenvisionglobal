@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Compare prices · KeenVision Global</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/flights.css">
+<style>
+.compare-list{display:grid;gap:.8rem}
+.site-row{display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1rem 1.2rem;flex-wrap:wrap}
+.site-row b{font:600 1.1rem var(--sans)}
+.site-row small{display:block;color:var(--muted)}
+.site-row a{background:#5b3f74;color:#fff;text-decoration:none;border-radius:12px;padding:.7rem 1.1rem;font-weight:600;white-space:nowrap}
+.site-row a:hover{background:#47305c}
+.summary dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.1rem;margin:0}
+.summary dt{color:var(--muted)}
+.summary dd{margin:0;font-weight:600}
+</style>
+<link rel="stylesheet" href="/assets/css/site-redesign.css">
+</head>
+<body>
+<header class="site-top"><div class="wrap"><a class="brand" href="/">KeenVision Global</a><nav class="subnav" aria-label="Main"><a href="/#holidays">Holidays</a><a href="/#tours">Tours</a><a href="/visas/">Visas</a><a href="/help/">Help</a><a href="/account/">Account</a><a id="langLink" href="/ar/compare/" hreflang="ar" lang="ar">العربية</a></nav></div></header>
+
+<main class="wrap comparison-page" style="padding:2rem 0 4rem">
+  <section class="card summary" id="summary">
+    <h1 style="margin-bottom:1rem" id="title">Compare prices</h1>
+    <dl id="details"></dl>
+  </section>
+
+  <section style="margin-top:1.5rem">
+    <h2 style="margin-bottom:.6rem" id="listTitle"></h2>
+    <p class="legal" style="margin-bottom:1rem">Each site shows its own prices and availability when you open it. We don't show prices we haven't checked. Your search is already filled in on each site.</p>
+    <div class="compare-list" id="sites"></div>
+  </section>
+
+  <div class="notice error" id="problem" role="alert" hidden></div>
+</main>
+
+<script type="module" src="/assets/js/compare.js"></script>
+<script>(function(){var p=location.pathname.replace(/^\/ar/,'')||'/';document.querySelectorAll('.subnav a').forEach(function(a){var h=(a.getAttribute('href')||'').replace(/^\/ar/,'').split('#')[0];if(h&&h!=='/'&&p.indexOf(h)===0)a.classList.add('on');});})();</script>
+<footer class="site-footer"><div class="footer-grid"><div><p class="footer-brand">KeenVision Global</p><p>Holidays, tours, flights, stays and visa guidance.</p></div><div><h2>Explore</h2><ul><li><a href="/packages/">Holidays</a></li><li><a href="/packages/?category=tour">Tours</a></li><li><a href="/flights/">Flights</a></li><li><a href="/hotels/">Hotels</a></li><li><a href="/visas/">Visa enquiry</a></li></ul></div><div><h2>Help and account</h2><ul><li><a href="/help/">Help and questions</a></li><li><a href="/account/">Account</a></li><li><a href="/bookings/">Find my booking</a></li><li><a href="mailto:info@keenvisionglobal.com">Email an adviser</a></li><li><a href="/terms/">Terms and refunds</a></li><li><a href="/privacy/">Privacy</a></li></ul></div></div><div class="footer-copy">&copy; 2026 KeenVision Global</div></footer>
+</body>
+</html>

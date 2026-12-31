@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>حسابي · KeenVision Global</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/flights.css">
+<style>
+.trip{display:flex;justify-content:space-between;align-items:center;gap:1rem;border:1px solid var(--line);border-radius:16px;padding:.9rem 1rem;margin-bottom:.6rem;background:var(--field)}
+.trip small{display:block;color:var(--muted);margin-top:.15rem}
+.trip-action .btn.small{padding:.45rem .8rem;font-size:.88rem}
+.section-title{font-family:var(--serif);font-size:1.35rem;margin:1.4rem 0 .6rem}
+.review-box{margin-top:1.2rem;padding:1.2rem}
+</style>
+<link rel="stylesheet" href="/assets/css/site-redesign.css">
+</head>
+<body>
+<header class="site-top"><div class="wrap"><a class="brand" href="/ar/">كين فيجن جلوبال</a><nav class="subnav" aria-label="الصفحات الرئيسية"><a href="/ar/#holidays">العطلات</a><a href="/ar/#tours">الجولات</a><a href="/ar/visas/">التأشيرات</a><a href="/ar/help/">المساعدة</a><a href="/ar/account/">حسابي</a><a href="/account/">English</a></nav></div></header>
+<main class="wrap account-page" style="padding:2rem 0 4rem;max-width:860px">
+  <section class="card" id="guest" hidden>
+    <span class="eyebrow">حسابك</span>
+    <h1 style="margin-bottom:.4rem">سجّل الدخول أو أنشئ حساباً</h1>
+    <p class="legal" style="margin-bottom:1rem">يتيح لك حسابك رؤية عطلاتك وكتابة تقييم بعد حجزها.</p>
+    <div class="tabs" role="tablist" style="margin-bottom:1rem">
+      <button class="tab" type="button" id="tabIn" role="tab" aria-selected="true">تسجيل الدخول</button>
+      <button class="tab" type="button" id="tabUp" role="tab" aria-selected="false">إنشاء حساب</button>
+    </div>
+    <form id="signInForm" novalidate>
+      <div class="field"><label class="lbl" for="inEmail">البريد الإلكتروني</label><input id="inEmail" type="email" autocomplete="email" required></div>
+      <div class="field" style="margin-top:.8rem"><label class="lbl" for="inPassword">كلمة المرور</label><input id="inPassword" type="password" autocomplete="current-password" required></div>
+      <div class="actions"><button class="btn primary" type="submit">تسجيل الدخول</button></div>
+    </form>
+    <form id="signUpForm" novalidate hidden>
+      <div class="field"><label class="lbl" for="upName">الاسم الكامل</label><input id="upName" autocomplete="name" required></div>
+      <div class="field" style="margin-top:.8rem"><label class="lbl" for="upEmail">البريد الإلكتروني</label><input id="upEmail" type="email" autocomplete="email" required></div>
+      <div class="field" style="margin-top:.8rem"><label class="lbl" for="upPassword">اختر كلمة مرور</label><input id="upPassword" type="password" autocomplete="new-password" minlength="8" required></div>
+      <p class="legal" style="margin-top:.5rem">٨ أحرف على الأقل.</p>
+      <div class="actions"><button class="btn primary" type="submit">إنشاء الحساب</button></div>
+    </form>
+    <div class="notice error" id="guestError" role="alert" hidden></div>
+  </section>
+
+  <section class="card" id="member" hidden>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+      <div><span class="eyebrow">الحساب</span><h1 id="hello" style="margin-bottom:0"></h1></div>
+      <button class="btn secondary" type="button" id="signOut">تسجيل الخروج</button>
+    </div>
+    <div class="notice info" id="trackNotice" role="status" hidden></div>
+    <h2 class="section-title">عطلاتك وجولاتك</h2>
+    <div id="trips"></div>
+    <section class="card review-box" id="reviewBox" hidden>
+      <h2 id="reviewHeading" class="section-title" style="margin-top:0"></h2>
+      <form id="reviewForm" novalidate>
+        <div class="field"><label class="lbl" id="reviewRatingLbl" for="rating"></label><select id="rating"></select></div>
+        <div class="field" style="margin-top:.8rem"><label class="lbl" id="reviewTitleLbl" for="reviewTitle"></label><input id="reviewTitle" maxlength="80"></div>
+        <div class="field" style="margin-top:.8rem"><label class="lbl" id="reviewBodyLbl" for="reviewBody"></label><textarea id="reviewBody" rows="4" maxlength="1000" required></textarea></div>
+        <input type="hidden" id="reviewFor">
+        <div class="actions"><button class="btn secondary" type="button" id="reviewCancel"></button><button class="btn primary" type="submit" id="reviewSubmit"></button></div>
+        <div class="notice error" id="reviewNotice" role="alert" hidden></div>
+      </form>
+    </section>
+  </section>
+</main>
+<script type="module" src="/assets/js/account.js"></script>
+<footer class="site-footer"><div class="footer-grid"><div><p class="footer-brand">كين فيجن جلوبال</p><p>عطلات وجولات ورحلات طيران وإقامة وإرشادات التأشيرات.</p></div><div><h2>استكشف</h2><ul><li><a href="/ar/packages/">العطلات</a></li><li><a href="/ar/packages/?category=tour">الجولات</a></li><li><a href="/ar/compare/?type=flight">الطيران</a></li><li><a href="/ar/compare/?type=hotel">الفنادق</a></li><li><a href="/ar/visas/">طلب تأشيرة</a></li></ul></div><div><h2>المساعدة والحساب</h2><ul><li><a href="/ar/help/">المساعدة والأسئلة</a></li><li><a href="/ar/account/">حسابي</a></li><li><a href="/ar/bookings/">ابحث عن حجزي</a></li><li><a href="mailto:info@keenvisionglobal.com">راسل مستشاراً</a></li><li><a href="/ar/terms/">الشروط والاسترداد</a></li><li><a href="/ar/privacy/">الخصوصية</a></li></ul></div></div><div class="footer-copy">&copy; 2026 KeenVision Global</div></footer>
+</body>
+</html>

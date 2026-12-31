@@ -1,0 +1,145 @@
+{
+  "cleanUrls": true,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        }
+      ]
+    },
+    {
+      "source": "/admin",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/admin/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/api/admin/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/api/account(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store, max-age=0"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/flights/search",
+      "destination": "/api/flights?action=search"
+    },
+    {
+      "source": "/api/flights/order",
+      "destination": "/api/flights?action=order"
+    },
+    {
+      "source": "/api/packages/book",
+      "destination": "/api/packages?action=book"
+    },
+    {
+      "source": "/api/packages",
+      "destination": "/api/packages?action=list"
+    },
+    {
+      "source": "/api/visa/enquiry",
+      "destination": "/api/visa?action=enquiry"
+    },
+    {
+      "source": "/api/hotels/search",
+      "destination": "/api/hotels?action=search"
+    },
+    {
+      "source": "/api/hotels/book",
+      "destination": "/api/hotels?action=book"
+    },
+    {
+      "source": "/api/admin/login",
+      "destination": "/api/admin/auth?action=login"
+    },
+    {
+      "source": "/api/admin/logout",
+      "destination": "/api/admin/auth?action=logout"
+    },
+    {
+      "source": "/api/admin/session",
+      "destination": "/api/admin/auth?action=session"
+    },
+    {
+      "source": "/api/admin/summary",
+      "destination": "/api/admin/data?resource=summary"
+    },
+    {
+      "source": "/api/admin/bookings",
+      "destination": "/api/admin/data?resource=bookings"
+    },
+    {
+      "source": "/api/admin/enquiries",
+      "destination": "/api/admin/data?resource=enquiries"
+    },
+    {
+      "source": "/api/admin/packages",
+      "destination": "/api/admin/data?resource=packages"
+    },
+    {
+      "source": "/api/admin/reviews",
+      "destination": "/api/admin/data?resource=reviews"
+    }
+  ]
+}

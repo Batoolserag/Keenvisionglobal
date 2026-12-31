@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hotels · KeenVision Global</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/flights.css">
+<link rel="stylesheet" href="/assets/css/site-redesign.css">
+</head>
+<body>
+<header class="site-top">
+  <div class="wrap">
+    <a class="brand" href="/">KeenVision Global</a>
+    <nav style="display:flex;gap:1rem"><a class="back" href="/flights/">Flights</a><a class="back" href="/packages/">Packages</a><a class="back" href="/">Home</a></nav>
+  </div>
+</header>
+
+<div class="env-banner"><div class="wrap"><strong>Demonstration hotels.</strong> No hotel supplier is connected yet. Hotels, rooms, prices and availability shown here are invented for demonstration. Bookings are demo records only.</div></div>
+
+<main class="wrap journey-page" style="padding-bottom:4rem">
+  <nav class="steps" aria-label="Booking steps">
+    <span data-step-label="search">1 Search</span>
+    <span data-step-label="results">2 Choose a room</span>
+    <span data-step-label="guests">3 Guests</span>
+    <span data-step-label="checkout">4 Checkout</span>
+    <span data-step-label="confirm">5 Confirmation</span>
+  </nav>
+
+  <section data-step="search" class="card panel">
+    <h1 style="margin-bottom:1rem">Find a hotel</h1>
+    <form id="hotelSearch" novalidate>
+      <div class="grid-2">
+        <div class="field">
+          <label class="lbl" for="hDest">Destination</label>
+          <select id="hDest"></select>
+          <span class="error" data-error-for="destination" hidden></span>
+        </div>
+        <div class="field">
+          <label class="lbl" for="hIn">Check-in</label>
+          <input id="hIn" type="date" required>
+          <span class="error" data-error-for="checkIn" hidden></span>
+        </div>
+        <div class="field">
+          <label class="lbl" for="hOut">Check-out</label>
+          <input id="hOut" type="date" required>
+          <span class="error" data-error-for="checkOut" hidden></span>
+        </div>
+        <div class="field">
+          <span class="lbl">Rooms, adults and children</span>
+          <div class="card" style="padding:.2rem .9rem;background:var(--field)">
+            <div class="pax"><div>Rooms</div><div class="stepper"><button type="button" data-h="rooms" data-dir="-1" aria-label="Fewer rooms">−</button><output id="oRooms">1</output><button type="button" data-h="rooms" data-dir="1" aria-label="More rooms">+</button></div></div>
+            <div class="pax"><div>Adults</div><div class="stepper"><button type="button" data-h="adults" data-dir="-1" aria-label="Fewer adults">−</button><output id="oAdults">2</output><button type="button" data-h="adults" data-dir="1" aria-label="More adults">+</button></div></div>
+            <div class="pax"><div>Children</div><div class="stepper"><button type="button" data-h="children" data-dir="-1" aria-label="Fewer children">−</button><output id="oChildren">0</output><button type="button" data-h="children" data-dir="1" aria-label="More children">+</button></div></div>
+          </div>
+          <span class="error" data-error-for="guests" hidden></span>
+        </div>
+      </div>
+      <div class="actions"><button class="btn primary" type="submit" id="hSearchBtn">Search hotels</button></div>
+      <div class="notice error" id="hotelError" role="alert" hidden></div>
+    </form>
+  </section>
+
+  <section data-step="results" class="panel" hidden>
+    <p class="result-count" id="hotelCount" aria-live="polite" style="margin-bottom:.2rem"></p>
+    <p class="legal" id="providerLine" style="margin-bottom:1rem"></p>
+    <div id="hotelList" class="offers"></div>
+    <div class="actions"><button class="btn secondary" type="button" data-go="search">Change search</button></div>
+  </section>
+
+  <section data-step="guests" class="card panel" hidden>
+    <div id="roomSummary"></div>
+    <h2 style="margin-top:1.4rem">Guests</h2>
+    <p class="legal">Enter the name of each guest as on their identification.</p>
+    <form id="guestForm" novalidate>
+      <div id="guestFields" class="grid-2" style="margin-top:1rem"></div>
+      <div class="grid-2" style="margin-top:1.2rem">
+        <div class="field"><label class="lbl" for="gEmail">Contact email</label><input id="gEmail" type="email" autocomplete="email"><span class="error" data-error-for="contact.email" hidden></span></div>
+        <div class="field"><label class="lbl" for="gPhone">Contact phone (international format)</label><input id="gPhone" type="tel" placeholder="+966 50 000 0000"><span class="error" data-error-for="contact.phone" hidden></span></div>
+      </div>
+      <div class="actions">
+        <button class="btn secondary" type="button" data-go="results">Back</button>
+        <button class="btn primary" type="submit">Review booking</button>
+      </div>
+    </form>
+  </section>
+
+  <section data-step="checkout" class="card panel" hidden>
+    <span class="badge">Checkout</span>
+    <h2 style="margin-top:.8rem">Confirm your demo booking</h2>
+    <p class="legal">No card details are collected and no payment is taken. This saves a demonstration booking only.</p>
+    <div class="summary" id="hotelCheckout" style="margin-top:1rem"></div>
+    <div class="actions">
+      <button class="btn secondary" type="button" data-go="guests">Edit guests</button>
+      <button class="btn primary" type="button" id="hConfirm">Confirm booking</button>
+    </div>
+    <div class="notice error" id="checkoutError" role="alert" hidden></div>
+  </section>
+
+  <section data-step="confirm" class="card panel" hidden>
+    <span class="badge">Demo booking</span>
+    <h2 style="margin-top:.8rem">Booking confirmed</h2>
+    <p class="legal">This is a demonstration record. No hotel has been contacted and no reservation has been made.</p>
+    <div class="summary" id="hotelConfirm" style="margin-top:1rem"></div>
+    <div class="actions"><button class="btn primary" type="button" data-go="search">Search again</button></div>
+  </section>
+</main>
+
+<script type="module" src="/assets/js/hotels.js"></script>
+<footer class="site-footer"><div class="footer-grid"><div><p class="footer-brand">KeenVision Global</p><p>Holidays, tours, flights, stays and visa guidance.</p></div><div><h2>Explore</h2><ul><li><a href="/packages/">Holidays</a></li><li><a href="/packages/?category=tour">Tours</a></li><li><a href="/flights/">Flights</a></li><li><a href="/hotels/">Hotels</a></li><li><a href="/visas/">Visa enquiry</a></li></ul></div><div><h2>Help and account</h2><ul><li><a href="/help/">Help and questions</a></li><li><a href="/account/">Account</a></li><li><a href="/bookings/">Find my booking</a></li><li><a href="mailto:info@keenvisionglobal.com">Email an adviser</a></li><li><a href="/terms/">Terms and refunds</a></li><li><a href="/privacy/">Privacy</a></li></ul></div></div><div class="footer-copy">&copy; 2026 KeenVision Global</div></footer>
+</body>
+</html>

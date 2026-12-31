@@ -1,0 +1,10 @@
+{
+  "asOf": "Indicative rates for display only. Update from a rate provider before launch. Flight fares are shown in the currency the supplier returns.",
+  "base": "SAR",
+  "unitsOfSarPer1": {
+    "SAR": 1, "AED": 1.0211, "QAR": 1.0302, "KWD": 12.2, "BHD": 9.97, "OMR": 9.75,
+    "USD": 3.75, "EUR": 4.05, "GBP": 4.76, "JOD": 5.29, "EGP": 0.078, "MAD": 0.37,
+    "TRY": 0.11, "INR": 0.045, "PKR": 0.0134, "MYR": 0.82, "IDR": 0.00023, "THB": 0.11,
+    "JPY": 0.025, "CNY": 0.52, "CHF": 4.2, "CAD": 2.7, "AUD": 2.4
+  }
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Visa enquiry · KeenVision Global</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/flights.css">
+<link rel="stylesheet" href="/assets/css/site-redesign.css">
+</head>
+<body>
+<header class="site-top"><div class="wrap"><a class="brand" href="/">KeenVision Global</a><nav class="subnav" aria-label="Main"><a href="/#holidays">Holidays</a><a href="/#tours">Tours</a><a href="/visas/">Visas</a><a href="/help/">Help</a><a href="/account/">Account</a><a href="/ar/visas/">العربية</a></nav></div></header>
+
+<main class="wrap visa-page" style="padding-bottom:4rem">
+  <nav class="steps" aria-label="Enquiry steps">
+    <span data-step-label="form">1 Details</span>
+    <span data-step-label="done">2 Received</span>
+  </nav>
+
+  <section data-step="form" class="card panel">
+    <h1 style="margin-bottom:.4rem">Visa enquiry</h1>
+    <p class="legal" style="margin-bottom:1.2rem">Tell us where you are travelling and an adviser will confirm the requirements and fees for your nationality. Submitting this form does not apply for a visa. Passport numbers are not collected here.</p>
+    <form id="visaForm" novalidate>
+      <div class="grid-2">
+        <div class="field">
+          <label class="lbl" for="nationality">Your nationality</label>
+          <select id="nationality" required><option value="">Choose…</option></select>
+          <span class="error" data-error-for="nationality" hidden></span>
+        </div>
+        <div class="field">
+          <label class="lbl" for="destination">Destination country</label>
+          <select id="destination" required><option value="">Choose…</option></select>
+          <span class="error" data-error-for="destination" hidden></span>
+        </div>
+        <div class="field">
+          <label class="lbl" for="visaType">Visa type</label>
+          <select id="visaType">
+            <option value="tourist">Tourist</option>
+            <option value="business">Business</option>
+            <option value="family_visit">Family visit</option>
+            <option value="transit">Transit</option>
+            <option value="student">Student</option>
+            <option value="other">Other</option>
+          </select>
+          <span class="error" data-error-for="visaType" hidden></span>
+        </div>
+        <div class="field">
+          <label class="lbl" for="travelDate">Intended travel date</label>
+          <input id="travelDate" type="date" required>
+          <span class="error" data-error-for="travelDate" hidden></span>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:1rem">
+        <div class="field">
+          <span class="lbl">Number of applicants</span>
+          <div class="stepper" style="padding:.3rem 0"><button type="button" id="fewer" aria-label="Fewer applicants">−</button><output id="count">1</output><button type="button" id="more" aria-label="More applicants">+</button></div>
+        </div>
+        <div class="field">
+          <label class="lbl" for="notes">Anything else we should know (optional)</label>
+          <input id="notes" maxlength="500" placeholder="For example, previous visa refusals or a group visit">
+        </div>
+      </div>
+
+      <div id="applicantFields" class="grid-2" style="margin-top:1rem"></div>
+
+      <div class="grid-2" style="margin-top:1.2rem">
+        <div class="field">
+          <label class="lbl" for="email">Contact email</label>
+          <input id="email" type="email" autocomplete="email">
+          <span class="error" data-error-for="contact.email" hidden></span>
+        </div>
+        <div class="field">
+          <label class="lbl" for="phone">Contact phone (international format)</label>
+          <input id="phone" type="tel" placeholder="+966 50 000 0000" autocomplete="tel">
+          <span class="error" data-error-for="contact.phone" hidden></span>
+        </div>
+      </div>
+      <input id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:fixed;top:-10000px;width:1px;height:1px;opacity:0">
+
+      <div class="actions"><button class="btn primary" type="submit" id="submitBtn">Send enquiry to an adviser</button></div>
+      <div class="notice error" id="formError" role="alert" hidden></div>
+    </form>
+  </section>
+
+  <section data-step="done" class="card panel" hidden>
+    <span class="badge">Enquiry received</span>
+    <h2 style="margin-top:.8rem">Thank you</h2>
+    <p style="margin-top:.6rem">Your reference is <strong id="visaRef" style="font-family:var(--serif);font-size:1.3rem"></strong>. An adviser will confirm the visa requirements, fees and documents for your case.</p>
+    <p class="legal">This is a request for guidance. It is not a visa application, and no application has been submitted to any embassy or government system.</p>
+    <div class="actions"><a class="btn secondary" href="/">Back to home</a></div>
+  </section>
+</main>
+
+<script type="module" src="/assets/js/visas.js"></script>
+<script>(function(){var p=location.pathname.replace(/^\/ar/,'')||'/';document.querySelectorAll('.subnav a').forEach(function(a){var h=(a.getAttribute('href')||'').replace(/^\/ar/,'').split('#')[0];if(h&&h!=='/'&&p.indexOf(h)===0)a.classList.add('on');});})();</script>
+<footer class="site-footer"><div class="footer-grid"><div><p class="footer-brand">KeenVision Global</p><p>Holidays, tours, flights, stays and visa guidance.</p></div><div><h2>Explore</h2><ul><li><a href="/packages/">Holidays</a></li><li><a href="/packages/?category=tour">Tours</a></li><li><a href="/flights/">Flights</a></li><li><a href="/hotels/">Hotels</a></li><li><a href="/visas/">Visa enquiry</a></li></ul></div><div><h2>Help and account</h2><ul><li><a href="/help/">Help and questions</a></li><li><a href="/account/">Account</a></li><li><a href="/bookings/">Find my booking</a></li><li><a href="mailto:info@keenvisionglobal.com">Email an adviser</a></li><li><a href="/terms/">Terms and refunds</a></li><li><a href="/privacy/">Privacy</a></li></ul></div></div><div class="footer-copy">&copy; 2026 KeenVision Global</div></footer>
+</body>
+</html>

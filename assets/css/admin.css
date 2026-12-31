@@ -1,0 +1,20 @@
+/* Admin dashboard styles. Built on flights.css for colours and components. */
+.tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tab{background:transparent;border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-weight:600;color:var(--muted);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--green);border-color:var(--green);color:var(--cream)}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.9rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1rem 1.1rem}
+.stat small{display:block;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+.stat b{display:block;font:600 1.6rem var(--sans);color:var(--green);margin-top:.2rem}
+.stat em{display:block;font-style:normal;font-size:.8rem;color:var(--muted);margin-top:.2rem}
+.plain{margin:.5rem 0 0;padding-left:1.2rem}
+.plain li{margin:.3rem 0}
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:18px}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:.65rem .75rem;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);background:#f4f1e8}
+td small{display:block;color:var(--muted)}
+.chip-demo{background:var(--gold);color:#fff;border-radius:999px;padding:.15rem .55rem;font-size:.75rem;font-weight:700}
+.chip-live{background:#215450;color:#fff;border-radius:999px;padding:.15rem .55rem;font-size:.75rem;font-weight:700}
+select.status{padding:.35rem .5rem;border-radius:10px;border:1px solid var(--line);background:#fff}
+.empty-row td{text-align:center;color:var(--muted);padding:1.5rem}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Holidays and tours · KeenVision Global</title>
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://keenvisionglobal.com/packages/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/flights.css">
+<link rel="stylesheet" href="/assets/css/site-redesign.css">
+</head>
+<body>
+<header class="site-top">
+  <div class="wrap">
+    <a class="brand" href="/ar/">KeenVision Global</a>
+    <nav class="subnav" aria-label="الصفحات الرئيسية"><a href="/ar/packages/">العطلات</a><a href="/ar/packages/?category=tour">الجولات</a><a href="/ar/visas/">التأشيرات</a><a href="/ar/help/">المساعدة</a><a href="/ar/account/">حسابي</a><a href="/packages/">English</a></nav>
+  </div>
+</header>
+
+<div class="env-banner" id="sourceBanner" hidden><div class="wrap" id="sourceText"></div></div>
+
+<main class="wrap package-page" style="padding:2rem 0 4rem">
+  <nav class="steps" aria-label="Booking steps">
+    <span data-step-label="list" data-i="stepList">1 Browse</span>
+    <span data-step-label="detail" data-i="stepDetail">2 Holiday</span>
+    <span data-step-label="travellers" data-i="stepTravellers">3 Travellers</span>
+    <span data-step-label="checkout" data-i="stepCheckout">4 Checkout</span>
+    <span data-step-label="confirm" data-i="stepConfirm">5 Confirmation</span>
+  </nav>
+
+  <!-- 1. BROWSE -->
+  <section data-step="list" class="panel">
+    <h1 style="margin-bottom:.8rem" data-i="pgTitle">Holidays and tours</h1>
+    <div class="tabs" role="tablist" style="margin-bottom:1rem">
+      <button class="tab" type="button" role="tab" data-cat="" aria-selected="true" data-i="catAll">All</button>
+      <button class="tab" type="button" role="tab" data-cat="package" aria-selected="false" data-i="catHoliday">Holidays</button>
+      <button class="tab" type="button" role="tab" data-cat="tour" aria-selected="false" data-i="catTour">Tours</button>
+    </div>
+    <form id="filterForm" class="card" style="margin-bottom:1.2rem" novalidate>
+      <div class="toolbar" style="margin:0">
+        <div class="field"><label class="lbl" for="fDest" data-i="lDest">Destination</label><select id="fDest"><option value="" data-i="optAllDest">All destinations</option></select></div>
+        <div class="field"><label class="lbl" for="fPrice" data-i="lPrice">Price per person</label>
+          <select id="fPrice">
+            <option value="" data-i="optAnyPrice">Any price</option>
+            <option value="0-2500" data-i="optUpTo2500">Up to SAR 2,500</option>
+            <option value="2500-4000" data-i="optMid">SAR 2,500 – 4,000</option>
+            <option value="4000-" data-i="optOver4000">SAR 4,000 and above</option>
+          </select></div>
+        <div class="field"><label class="lbl" for="fNights" data-i="lLength">Length</label>
+          <select id="fNights">
+            <option value="" data-i="optAnyLength">Any length</option>
+            <option value="1-3" data-i="opt1to3">1 to 3 nights</option>
+            <option value="4-5" data-i="opt4to5">4 to 5 nights</option>
+            <option value="6-" data-i="opt6plus">6 nights or more</option>
+          </select></div>
+        <div class="field"><label class="lbl" for="fCur">العملة</label>
+          <select id="fCur"><option value="SAR">ريال سعودي · SAR</option><option value="AED">درهم إماراتي · AED</option><option value="QAR">ريال قطري · QAR</option><option value="KWD">دينار كويتي · KWD</option><option value="BHD">دينار بحريني · BHD</option><option value="OMR">ريال عماني · OMR</option><option value="USD">دولار أمريكي · USD</option><option value="EUR">يورو · EUR</option><option value="GBP">جنيه إسترليني · GBP</option></select></div>
+        <div class="field"><label class="lbl" for="fSort" data-i="lSort">Sort by</label>
+          <select id="fSort">
+            <option value="price_asc" data-i="sortPriceUp">Lowest price</option>
+            <option value="price_desc" data-i="sortPriceDown">Highest price</option>
+            <option value="duration_asc" data-i="sortShort">Shortest</option>
+            <option value="duration_desc" data-i="sortLong">Longest</option>
+          </select></div>
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+      </div>
+    </form>
+    <div class="notice error" id="listError" role="alert" hidden></div>
+    <div class="pkg-grid" id="pkgGrid" aria-live="polite"></div>
+  </section>
+
+  <!-- 2. DETAIL AND TRAVELLER COUNT -->
+  <section data-step="detail" class="card panel" hidden>
+    <div id="detailBody"></div>
+    <div class="grid-3" style="margin-top:1.4rem">
+      <div class="field"><span class="lbl" data-i="lAdults">Adults</span>
+        <div class="stepper" style="padding:.3rem 0"><button type="button" data-count="adults" data-dir="-1" aria-label="-">−</button><output id="cAdults">1</output><button type="button" data-count="adults" data-dir="1" aria-label="+">+</button></div></div>
+      <div class="field"><span class="lbl" data-i="lChildren">Children (2–11)</span>
+        <div class="stepper" style="padding:.3rem 0"><button type="button" data-count="children" data-dir="-1" aria-label="-">−</button><output id="cChildren">0</output><button type="button" data-count="children" data-dir="1" aria-label="+">+</button></div></div>
+      <div class="field date-field" id="fieldDate"><label class="lbl" for="travelDateButton" id="lDate" data-i="lDate">Travel date</label><button class="date-trigger" type="button" id="travelDateButton" aria-haspopup="dialog" aria-expanded="false">Choose a date</button><div class="date-pop" id="travelCalendar" role="dialog" aria-label="Travel date" hidden></div><input id="travelDate" type="hidden"><span class="error" data-error-for="travelDate" hidden></span></div>
+      <div class="field" id="fixedDate" hidden><span class="lbl" id="fixedLbl">Fixed departure</span><div class="fixed-val" id="fixedVal"></div></div>
+    </div>
+    <div class="summary" style="margin-top:1.2rem"><dl><dt data-i="lTotal">Total</dt><dd class="total" id="totalPrice"></dd></dl></div>
+    <p class="legal" id="bookingNote"></p>
+    <div class="actions">
+      <button class="btn secondary" type="button" data-go="list" data-i="btnBack">Back to holidays</button>
+      <button class="btn primary" type="button" id="toTravellers" data-i="btnContinue">Continue to travellers</button>
+    </div>
+    <div class="notice error" id="detailError" role="alert" hidden></div>
+  </section>
+
+  <!-- 3. TRAVELLERS -->
+  <section data-step="travellers" class="card panel" hidden>
+    <h2 data-i="hTravellers">Travellers</h2>
+    <p class="legal" data-i="noteNames">Enter names exactly as they appear on passports.</p>
+    <form id="travellerForm" novalidate>
+      <div id="travellerFields" class="grid-2" style="margin-top:1rem"></div>
+      <div class="grid-2" style="margin-top:1.2rem">
+        <div class="field"><label class="lbl" for="pEmail" data-i="lEmail">Contact email</label><input id="pEmail" type="email" autocomplete="email"><span class="error" data-error-for="contact.email" hidden></span></div>
+        <div class="field"><label class="lbl" for="pPhone" data-i="lPhone">Contact phone (international format)</label><input id="pPhone" type="tel" placeholder="+966 50 000 0000" autocomplete="tel"><span class="error" data-error-for="contact.phone" hidden></span></div>
+      </div>
+      <div class="actions">
+        <button class="btn secondary" type="button" data-go="detail" data-i="btnBack2">Back</button>
+        <button class="btn primary" type="submit" data-i="btnReview">Review booking</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- 4. CHECKOUT -->
+  <section data-step="checkout" class="card panel" hidden>
+    <h2 style="margin-top:.8rem" data-i="hConfirmBooking">Confirm your booking</h2>
+    <p class="legal" data-i="noteNoPay">No card details are collected and no payment is taken. This saves a booking record.</p>
+    <div class="summary" id="checkoutSummary" style="margin-top:1rem"></div>
+    <div class="actions">
+      <button class="btn secondary" type="button" data-go="travellers" data-i="btnEditTrav">Edit travellers</button>
+      <button class="btn primary" type="button" id="confirmBtn" data-i="btnConfirm">Confirm booking</button>
+    </div>
+    <div class="notice error" id="checkoutError" role="alert" hidden></div>
+  </section>
+
+  <!-- 5. CONFIRMATION -->
+  <section data-step="confirm" class="card panel" hidden>
+    <span class="badge" data-i="hTest">Test booking</span>
+    <h2 style="margin-top:.8rem" data-i="hConfirmed">Booking recorded</h2>
+    <p class="legal" data-i="noteTest">This is a demonstration record. It is not a confirmed reservation with any hotel or operator.</p>
+    <div class="summary" id="confirmSummary" style="margin-top:1rem"></div>
+    <div class="actions"><button class="btn primary" type="button" data-go="list" data-i="btnMore">Browse more</button></div>
+  </section>
+</main>
+
+<script type="module" src="/assets/js/packages.js"></script>
+<script>(function(){var ar=location.pathname.indexOf('/ar/')===0;var p=location.pathname.replace(/^\/ar/,'')||'/';var tour=new URLSearchParams(location.search).get('category')==='tour';document.querySelectorAll('.subnav a').forEach(function(a){var h=(a.getAttribute('href')||'').replace(/^\/ar/,'').split('#')[0];var active=p.indexOf('/packages/')===0?(h===(tour?'/packages/?category=tour':'/packages/')):(h&&h!=='/'&&p.indexOf(h)===0);if(active)a.classList.add('on');if(a.textContent.trim()===(ar?'English':'العربية'))a.href=(ar?'/packages/':'/ar/packages/')+(tour?'?category=tour':'');});})();</script>
+<footer class="site-footer"><div class="footer-grid"><div><p class="footer-brand">كين فيجن جلوبال</p><p>عطلات وجولات ورحلات طيران وإقامة وإرشادات التأشيرات.</p></div><div><h2>استكشف</h2><ul><li><a href="/ar/packages/">العطلات</a></li><li><a href="/ar/packages/?category=tour">الجولات</a></li><li><a href="/ar/compare/?type=flight">الطيران</a></li><li><a href="/ar/compare/?type=hotel">الفنادق</a></li><li><a href="/ar/visas/">طلب تأشيرة</a></li></ul></div><div><h2>المساعدة والحساب</h2><ul><li><a href="/ar/help/">المساعدة والأسئلة</a></li><li><a href="/ar/account/">حسابي</a></li><li><a href="/ar/bookings/">ابحث عن حجزي</a></li><li><a href="mailto:info@keenvisionglobal.com">راسل مستشاراً</a></li><li><a href="/ar/terms/">الشروط والاسترداد</a></li><li><a href="/ar/privacy/">الخصوصية</a></li></ul></div></div><div class="footer-copy">&copy; 2026 KeenVision Global</div></footer>
+</body>
+</html>

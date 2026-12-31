@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flights · KeenVision Global</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/flights.css">
+<link rel="stylesheet" href="/assets/css/site-redesign.css">
+</head>
+<body>
+
+<header class="site-top">
+  <div class="wrap">
+    <a class="brand" href="/">KeenVision Global</a>
+    <a class="back" href="/packages/">Holiday packages</a> <a class="back" href="/">Back to home</a>
+  </div>
+</header>
+
+<div class="env-banner" id="envBanner" hidden>
+  <div class="wrap" id="envText"></div>
+</div>
+
+<main class="wrap journey-page" style="padding-bottom:4rem">
+  <nav class="steps" aria-label="Booking steps">
+    <span data-step-label="search">1 Search</span>
+    <span data-step-label="results">2 Choose</span>
+    <span data-step-label="passengers">3 Travellers</span>
+    <span data-step-label="checkout">4 Checkout</span>
+    <span data-step-label="confirm">5 Confirmation</span>
+  </nav>
+
+  <!-- 1. SEARCH -->
+  <section data-step="search" class="card panel">
+    <h1 style="margin-bottom:1rem">Find a flight</h1>
+    <form id="searchForm" novalidate>
+      <div class="trip-type" role="radiogroup" aria-label="Trip type">
+        <label><input type="radio" name="trip" value="oneway" checked><span>One way</span></label>
+        <label><input type="radio" name="trip" value="return"><span>Return</span></label>
+      </div>
+
+      <div class="grid-2">
+        <div class="field" id="fieldFrom">
+          <label class="lbl" for="inFrom">From</label>
+          <input id="inFrom" autocomplete="off" placeholder="City or airport" role="combobox" aria-expanded="false" aria-controls="listFrom" aria-autocomplete="list">
+          <ul class="suggest" id="listFrom" role="listbox" hidden></ul>
+          <span class="error" data-error-for="from" hidden></span>
+        </div>
+        <div class="field" id="fieldTo">
+          <label class="lbl" for="inTo">To</label>
+          <input id="inTo" autocomplete="off" placeholder="City or airport" role="combobox" aria-expanded="false" aria-controls="listTo" aria-autocomplete="list">
+          <ul class="suggest" id="listTo" role="listbox" hidden></ul>
+          <span class="error" data-error-for="to" hidden></span>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:.9rem">
+        <div class="field">
+          <label class="lbl" for="depart">Departure date</label>
+          <input id="depart" type="date" required>
+          <span class="error" data-error-for="depart" hidden></span>
+        </div>
+        <div class="field" id="fieldReturn" hidden>
+          <label class="lbl" for="returnDate">Return date</label>
+          <input id="returnDate" type="date">
+          <span class="error" data-error-for="return" hidden></span>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-top:.9rem">
+        <div class="field">
+          <span class="lbl">Passengers</span>
+          <div class="card" style="padding:.2rem .9rem;background:var(--field)">
+            <div class="pax"><div>Adults<small>12 and over</small></div><div class="stepper"><button type="button" data-pax="adults" data-dir="-1" aria-label="Fewer adults">−</button><output id="outAdults">1</output><button type="button" data-pax="adults" data-dir="1" aria-label="More adults">+</button></div></div>
+            <div class="pax"><div>Children<small>2 to 11</small></div><div class="stepper"><button type="button" data-pax="children" data-dir="-1" aria-label="Fewer children">−</button><output id="outChildren">0</output><button type="button" data-pax="children" data-dir="1" aria-label="More children">+</button></div></div>
+            <div class="pax"><div>Infants<small>Under 2, on a lap</small></div><div class="stepper"><button type="button" data-pax="infants" data-dir="-1" aria-label="Fewer infants">−</button><output id="outInfants">0</output><button type="button" data-pax="infants" data-dir="1" aria-label="More infants">+</button></div></div>
+          </div>
+          <span class="error" data-error-for="passengers" hidden></span>
+          <span class="error" data-error-for="infants" hidden></span>
+        </div>
+        <div class="field">
+          <label class="lbl" for="cabin">Cabin</label>
+          <select id="cabin">
+            <option value="economy">Economy</option>
+            <option value="premium_economy">Premium economy</option>
+            <option value="business">Business</option>
+            <option value="first">First</option>
+          </select>
+        </div>
+        <div class="field" style="align-self:end">
+          <button class="btn primary" type="submit" id="searchBtn">Search flights</button>
+        </div>
+      </div>
+      <div class="notice error" id="searchError" role="alert" hidden></div>
+    </form>
+  </section>
+
+  <!-- 2. RESULTS -->
+  <section data-step="results" class="panel" hidden>
+    <div class="toolbar" id="filters">
+      <div class="field">
+        <label class="lbl" for="fStops">Stops</label>
+        <select id="fStops">
+          <option value="any">Any</option>
+          <option value="0">Direct only</option>
+          <option value="1">Up to 1 stop</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="lbl" for="fAirline">Airline</label>
+        <select id="fAirline"><option value="all">All airlines</option></select>
+      </div>
+      <div class="field">
+        <label class="lbl" for="fSort">Sort by</label>
+        <select id="fSort">
+          <option value="price">Lowest price</option>
+          <option value="duration">Shortest journey</option>
+          <option value="departure">Earliest departure</option>
+        </select>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+    </div>
+    <div id="resultsBody" class="offers" aria-live="polite"></div>
+    <div class="actions"><button class="btn secondary" type="button" data-go="search">Change search</button></div>
+  </section>
+
+  <!-- 3. REVIEW AND TRAVELLERS -->
+  <section data-step="passengers" class="card panel" hidden>
+    <h2>Review your flight</h2>
+    <div id="reviewBody" style="margin-top:1rem"></div>
+    <h2 style="margin-top:2rem">Travellers</h2>
+    <p class="legal">Enter names exactly as they appear on passports. Demo bookings are not tickets.</p>
+    <form id="passengerForm" novalidate>
+      <div id="passengerFields" class="grid-2" style="margin-top:1rem"></div>
+      <div class="grid-2" style="margin-top:1.2rem">
+        <div class="field" id="fieldEmail">
+          <label class="lbl" for="contactEmail">Contact email</label>
+          <input id="contactEmail" type="email" autocomplete="email">
+          <span class="error" data-error-for="contact.email" hidden></span>
+        </div>
+        <div class="field" id="fieldPhone">
+          <label class="lbl" for="contactPhone">Contact phone (international format)</label>
+          <input id="contactPhone" type="tel" placeholder="+966 50 000 0000" autocomplete="tel">
+          <span class="error" data-error-for="contact.phone" hidden></span>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn secondary" type="button" data-go="results">Back to flights</button>
+        <button class="btn primary" type="submit">Continue to checkout</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- 4. DEMO CHECKOUT -->
+  <section data-step="checkout" class="card panel" hidden>
+    <span class="badge">Checkout</span>
+    <h2 style="margin-top:.8rem">Confirm your demo booking</h2>
+    <p class="legal">No card details are collected. Booking creates a sandbox reservation in the supplier's test environment, which is not a ticket and cannot be flown.</p>
+    <div class="summary" id="checkoutSummary" style="margin-top:1rem"></div>
+    <div class="actions">
+      <button class="btn secondary" type="button" data-go="passengers">Edit travellers</button>
+      <button class="btn primary" type="button" id="confirmBtn">Confirm booking</button>
+    </div>
+    <div class="notice error" id="checkoutError" role="alert" hidden></div>
+  </section>
+
+  <!-- 5. CONFIRMATION -->
+  <section data-step="confirm" class="card panel" hidden>
+    <span class="badge">Demo booking</span>
+    <h2 style="margin-top:.8rem">Booking confirmed</h2>
+    <p class="legal">This is a sandbox reservation for demonstration only. It is not a ticket and no payment was taken.</p>
+    <div class="summary" id="confirmSummary" style="margin-top:1rem"></div>
+    <div class="notice info" id="storageNotice" hidden></div>
+    <div class="actions"><button class="btn primary" type="button" data-go="search">Search another flight</button></div>
+  </section>
+</main>
+
+<script type="module" src="/assets/js/flights.js"></script>
+<footer class="site-footer"><div class="footer-grid"><div><p class="footer-brand">KeenVision Global</p><p>Holidays, tours, flights, stays and visa guidance.</p></div><div><h2>Explore</h2><ul><li><a href="/packages/">Holidays</a></li><li><a href="/packages/?category=tour">Tours</a></li><li><a href="/flights/">Flights</a></li><li><a href="/hotels/">Hotels</a></li><li><a href="/visas/">Visa enquiry</a></li></ul></div><div><h2>Help and account</h2><ul><li><a href="/help/">Help and questions</a></li><li><a href="/account/">Account</a></li><li><a href="/bookings/">Find my booking</a></li><li><a href="mailto:info@keenvisionglobal.com">Email an adviser</a></li><li><a href="/terms/">Terms and refunds</a></li><li><a href="/privacy/">Privacy</a></li></ul></div></div><div class="footer-copy">&copy; 2026 KeenVision Global</div></footer>
+</body>
+</html>

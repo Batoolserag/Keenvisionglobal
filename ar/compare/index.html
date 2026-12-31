@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مقارنة الأسعار · كين فيجن جلوبال</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/flights.css">
+<style>
+.compare-list{display:grid;gap:.8rem}
+.site-row{display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1rem 1.2rem;flex-wrap:wrap}
+.site-row b{font:600 1.1rem var(--sans)}
+.site-row small{display:block;color:var(--muted)}
+.site-row a{background:#5b3f74;color:#fff;text-decoration:none;border-radius:12px;padding:.7rem 1.1rem;font-weight:600;white-space:nowrap}
+.site-row a:hover{background:#47305c}
+.summary dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.1rem;margin:0}
+.summary dt{color:var(--muted)}
+.summary dd{margin:0;font-weight:600}
+@media (max-width:520px){.site-row{align-items:flex-start}.site-row a{white-space:normal}}
+</style>
+<link rel="stylesheet" href="/assets/css/site-redesign.css">
+</head>
+<body>
+<header class="site-top"><div class="wrap"><a class="brand" href="/ar/">كين فيجن جلوبال</a><nav class="subnav" aria-label="التنقل الرئيسي"><a href="/ar/#holidays">العطلات</a><a href="/ar/#tours">الجولات</a><a href="/ar/visas/">التأشيرات</a><a href="/ar/help/">المساعدة</a><a href="/ar/account/">حسابي</a><a id="langLink" href="/compare/" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+
+<main class="wrap comparison-page" style="padding:2rem 0 4rem">
+  <section class="card summary" id="summary">
+    <h1 style="margin-bottom:1rem" id="title">مقارنة الأسعار</h1>
+    <dl id="details"></dl>
+  </section>
+
+  <section style="margin-top:1.5rem">
+    <h2 style="margin-bottom:.6rem" id="listTitle"></h2>
+    <p class="legal" style="margin-bottom:1rem">يعرض كل موقع أسعاره ومدى التوفر عند فتحه. لا نعرض أسعاراً لم نتحقق منها، وتفاصيل بحثك مضافة مسبقاً.</p>
+    <div class="compare-list" id="sites"></div>
+  </section>
+
+  <div class="notice error" id="problem" role="alert" hidden></div>
+</main>
+
+<script type="module" src="/assets/js/compare.js"></script>
+<footer class="site-footer"><div class="footer-grid"><div><p class="footer-brand">كين فيجن جلوبال</p><p>عطلات وجولات ورحلات طيران وإقامة وإرشادات التأشيرات.</p></div><div><h2>استكشف</h2><ul><li><a href="/ar/packages/">العطلات</a></li><li><a href="/ar/packages/?category=tour">الجولات</a></li><li><a href="/ar/compare/?type=flight">الطيران</a></li><li><a href="/ar/compare/?type=hotel">الفنادق</a></li><li><a href="/ar/visas/">طلب تأشيرة</a></li></ul></div><div><h2>المساعدة والحساب</h2><ul><li><a href="/ar/help/">المساعدة والأسئلة</a></li><li><a href="/ar/account/">حسابي</a></li><li><a href="/ar/bookings/">ابحث عن حجزي</a></li><li><a href="mailto:info@keenvisionglobal.com">راسل مستشاراً</a></li><li><a href="/ar/terms/">الشروط والاسترداد</a></li><li><a href="/ar/privacy/">الخصوصية</a></li></ul></div></div><div class="footer-copy">&copy; 2026 KeenVision Global</div></footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "notice": "DEMONSTRATION INVENTORY. These hotels, rooms, prices and availability are invented for demonstration. No supplier is connected. Nothing here is a real reservation.",
+  "hotels": [
+    {
+      "id": "demo-bosphorus-house", "name": "Bosphorus House Hotel", "destination": "Istanbul", "country": "Turkey",
+      "location": "Sultanahmet, historic peninsula",
+      "images": [], "amenities": ["Free Wi-Fi", "Breakfast buffet", "Rooftop terrace", "Air conditioning", "Airport transfer on request"],
+      "rooms": [
+        { "id": "bh-std", "name": "Standard Double", "beds": "1 double bed", "max_guests": 2, "price_per_night": 720, "currency": "SAR", "available": 4, "cancellation": "free_until_3_days", "board": "Breakfast included" },
+        { "id": "bh-deluxe", "name": "Deluxe Bosphorus View", "beds": "1 king bed", "max_guests": 3, "price_per_night": 1080, "currency": "SAR", "available": 2, "cancellation": "non_refundable", "board": "Breakfast included" }
+      ]
+    },
+    {
+      "id": "demo-lagoon-resort", "name": "Lagoon Pearl Resort", "destination": "Maldives", "country": "Maldives",
+      "location": "North Male Atoll",
+      "images": [], "amenities": ["Overwater villa", "Half-board dining", "Snorkelling", "Spa", "Seaplane transfer on request"],
+      "rooms": [
+        { "id": "lp-beach", "name": "Beach Villa", "beds": "1 king bed", "max_guests": 2, "price_per_night": 2100, "currency": "SAR", "available": 3, "cancellation": "free_until_7_days", "board": "Half board" },
+        { "id": "lp-water", "name": "Overwater Villa", "beds": "1 king bed", "max_guests": 2, "price_per_night": 3400, "currency": "SAR", "available": 1, "cancellation": "free_until_14_days", "board": "Half board" }
+      ]
+    },
+    {
+      "id": "demo-alula-lodge", "name": "Desert Rock Lodge", "destination": "AlUla", "country": "Saudi Arabia",
+      "location": "AlUla old town edge",
+      "images": [], "amenities": ["Pool", "Desert tours desk", "Restaurant", "Free parking"],
+      "rooms": [
+        { "id": "dr-std", "name": "Superior Room", "beds": "1 king bed", "max_guests": 2, "price_per_night": 540, "currency": "SAR", "available": 6, "cancellation": "free_until_1_day", "board": "Breakfast included" },
+        { "id": "dr-family", "name": "Family Suite", "beds": "1 king, 2 single beds", "max_guests": 4, "price_per_night": 820, "currency": "SAR", "available": 2, "cancellation": "free_until_3_days", "board": "Breakfast included" }
+      ]
+    },
+    {
+      "id": "demo-lisbon-chiado", "name": "Chiado Square Hotel", "destination": "Lisbon", "country": "Portugal",
+      "location": "Chiado, central Lisbon",
+      "images": [], "amenities": ["Free Wi-Fi", "Breakfast buffet", "Gym", "Bar"],
+      "rooms": [
+        { "id": "cs-std", "name": "Classic Double", "beds": "1 double bed", "max_guests": 2, "price_per_night": 650, "currency": "SAR", "available": 5, "cancellation": "free_until_1_day", "board": "Breakfast included" }
+      ]
+    },
+    {
+      "id": "demo-riyadh-central", "name": "Central Riyadh Suites", "destination": "Riyadh", "country": "Saudi Arabia",
+      "location": "King Fahd District",
+      "images": [], "amenities": ["Free Wi-Fi", "Gym", "Restaurant", "Airport shuttle on request"],
+      "rooms": [
+        { "id": "crs-std", "name": "Executive Room", "beds": "1 king bed", "max_guests": 2, "price_per_night": 460, "currency": "SAR", "available": 8, "cancellation": "free_until_1_day", "board": "Room only" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Find my booking · KeenVision Global</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/flights.css">
+<link rel="stylesheet" href="/assets/css/site-redesign.css">
+</head>
+<body>
+<header class="site-top"><div class="wrap"><a class="brand" href="/">KeenVision Global</a><nav class="subnav" aria-label="Main"><a href="/#holidays">Holidays</a><a href="/#tours">Tours</a><a href="/visas/">Visas</a><a href="/help/">Help</a><a href="/account/">Account</a><a href="/ar/bookings/">العربية</a></nav></div></header>
+<main class="wrap booking-page" style="padding:2rem 0 4rem;max-width:820px">
+  <section class="card">
+    <h1 style="margin-bottom:.4rem">Find my booking</h1>
+    <p class="legal" style="margin-bottom:1rem">Enter the reference from your confirmation and the email address you booked with.</p>
+    <form id="lookupForm" novalidate>
+      <div class="grid-2">
+        <div class="field"><label class="lbl" for="ref">Reference</label><input id="ref" placeholder="KVD-XXXXXX" autocomplete="off" required></div>
+        <div class="field"><label class="lbl" for="em">Email</label><input id="em" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="actions"><button class="btn primary" type="submit" id="lookupBtn">Find booking</button></div>
+      <div class="notice error" id="lookupError" role="alert" hidden></div>
+    </form>
+    <div id="result" style="margin-top:1.4rem" hidden></div>
+  </section>
+</main>
+<script type="module" src="/assets/js/bookings.js"></script>
+<script>(function(){var p=location.pathname.replace(/^\/ar/,'')||'/';document.querySelectorAll('.subnav a').forEach(function(a){var h=(a.getAttribute('href')||'').replace(/^\/ar/,'').split('#')[0];if(h&&h!=='/'&&p.indexOf(h)===0)a.classList.add('on');});})();</script>
+<footer class="site-footer"><div class="footer-grid"><div><p class="footer-brand">KeenVision Global</p><p>Holidays, tours, flights, stays and visa guidance.</p></div><div><h2>Explore</h2><ul><li><a href="/packages/">Holidays</a></li><li><a href="/packages/?category=tour">Tours</a></li><li><a href="/flights/">Flights</a></li><li><a href="/hotels/">Hotels</a></li><li><a href="/visas/">Visa enquiry</a></li></ul></div><div><h2>Help and account</h2><ul><li><a href="/help/">Help and questions</a></li><li><a href="/account/">Account</a></li><li><a href="/bookings/">Find my booking</a></li><li><a href="mailto:info@keenvisionglobal.com">Email an adviser</a></li><li><a href="/terms/">Terms and refunds</a></li><li><a href="/privacy/">Privacy</a></li></ul></div></div><div class="footer-copy">&copy; 2026 KeenVision Global</div></footer>
+</body>
+</html>
